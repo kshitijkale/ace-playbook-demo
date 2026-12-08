@@ -1,0 +1,7 @@
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.13.4
+openai==2.54.0
+tiktoken==0.14.0
+python-dotenv==1.2.3
+numpy==2.5.2

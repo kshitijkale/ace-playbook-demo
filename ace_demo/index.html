@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ACE playbook replay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="top">
+    <div class="title">
+      <h1>How ACE builds its playbook</h1>
+      <div class="sub" id="sub"></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="k">Examples done</div><div class="v" id="st-done"></div></div>
+      <div class="stat"><div class="k">Right on first try</div><div class="v" id="st-first"></div></div>
+      <div class="stat"><div class="k">Playbook bullets</div><div class="v" id="st-bullets"></div></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" id="left">
+      <div id="valbanner" class="valbanner"></div>
+      <div id="detail"></div>
+      <div id="ticker"></div>
+    </section>
+    <section class="panel" id="right">
+      <div class="ph">
+        <h2>Playbook</h2>
+        <span class="pbcount" id="pbcount"></span>
+        <div class="legend">
+          <span><i class="sw new"></i>just added</span>
+          <span><i class="sw cite"></i>cited in the current answer</span>
+          <span><i class="sw harm"></i>marked harmful</span>
+        </div>
+      </div>
+      <div id="tiles"></div>
+      <div class="listhead">
+        <span id="listtitle"></span>
+        <span class="ctl">
+          <button data-view="full">Full playbook</button><button data-view="feed">Latest additions</button><button id="follow">Follow newest</button>
+        </span>
+      </div>
+      <div id="list"></div>
+      <div id="feed"></div>
+    </section>
+  </main>
+
+  <footer id="bar">
+    <div class="controls" id="controls">
+      <div class="row">
+        <button id="prev" title="Previous example (←)">◀ Prev</button>
+        <button id="play" class="primary" title="Play / pause (space)">Play</button>
+        <button id="next" title="Next example (→)">Next ▶</button>
+        <select id="task" title="Which ACE run"></select>
+        <button id="newrun" title="Run ACE live with your own OpenAI key">Run ACE live…</button>
+      </div>
+      <div class="row" id="livebar"><span class="badge">LIVE</span><span id="livestat"></span><button id="stoprun">Stop run</button></div>
+      <div class="row speeds" id="speeds"></div>
+    </div>
+    <div class="vlegend" id="vlegend">
+      <span><i class="sq o0"></i>right on first try</span>
+      <span><i class="sq o1"></i>fixed after reflection</span>
+      <span><i class="sq o2"></i>still wrong after 3 reflections</span>
+    </div>
+    <div class="stripwrap">
+      <div id="valmarks"></div>
+      <div id="strip"></div>
+      <div class="striplabels"><span>Training example 1</span><span id="striplast"></span></div>
+    </div>
+    <div class="clock">
+      <div class="k">Run clock</div>
+      <div class="v" id="clock"></div>
+      <div class="s" id="speedlabel"></div>
+    </div>
+  </footer>
+
+  <div id="overlay"></div>
+  <div id="toast"><span id="toasttext"></span><button id="toastx" title="Close">×</button></div>
+</div>
+
+<script src="data/goemotions.js"></script>
+<script src="data/ctibench.js"></script>
+<script src="data/ledgar.js"></script>
+<script src="data/finer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

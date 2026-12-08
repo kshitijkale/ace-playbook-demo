@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ace-playbook-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: ACE_MAX_RUNS
+        value: "2"
+      - key: ACE_MAX_EXAMPLES
+        value: "20"
+      - key: ACE_RUN_CAP
+        value: "0.5"

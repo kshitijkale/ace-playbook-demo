@@ -1,0 +1,6050 @@
+{
+ "task": "goemotions",
+ "labels": [
+  "admiration",
+  "amusement",
+  "anger",
+  "annoyance",
+  "approval",
+  "caring",
+  "confusion",
+  "curiosity",
+  "desire",
+  "disappointment",
+  "disapproval",
+  "disgust",
+  "embarrassment",
+  "excitement",
+  "fear",
+  "gratitude",
+  "grief",
+  "joy",
+  "love",
+  "nervousness",
+  "optimism",
+  "pride",
+  "realization",
+  "relief",
+  "remorse",
+  "sadness",
+  "surprise",
+  "neutral"
+ ],
+ "seed": 0,
+ "sources_sha256": {
+  "train.parquet": "b7d74279616ae7c9b8374ab62ea9f9d6504d36a577bb17f745d720dc2b0d4e76",
+  "validation.parquet": "d46ad5633c4fa41829d22d549743a7bf858d94129536a02af7280c281db5e63a",
+  "test.parquet": "fd0953e535ba2569edc6a1daaa1133f8e4b9071691d540c9bab812fda132bc26"
+ },
+ "sizes": {
+  "train": 300,
+  "val": 100,
+  "test": 800
+ },
+ "train": [
+  {
+   "id": "goemotions:train:ed5rqvs",
+   "x": "But did you see my friend sent me a picture of [NAME] trying to tell me he's having a baby",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:eem7pr7",
+   "x": "A bit of storybook now and again never hurt anyone :D So happy for the both of you!",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:ef0qg1f",
+   "x": "I\u2019m also glad I\u2019m not the only one that swears a lot at the bastard objects.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:efbmmd3",
+   "x": "Stop. The Bulls played great tonight.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eeqnnlu",
+   "x": "this is one of the few quality ones posted",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eescsuh",
+   "x": "I honestly couldn't care less if we lose or not. I'm over the moon about [NAME] and nothing could make me unhappy",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:efghz2n",
+   "x": "Why? They deserve it.",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edkzg9m",
+   "x": "Because it's incredibly cringy.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:eew5ghk",
+   "x": "Why do the people there lose their jobs? Not doubting you, I just don't understand those rehab centers.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:train:ee14r10",
+   "x": "Ballarat so we don\u2019t lose the [NAME] bros.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef3zvoq",
+   "x": "Yes.... base on the things I\u2019ve seen on his phone but he said he never rly did it....",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ednhxmf",
+   "x": "Congratulations on your sobriety! A years worth of sobriety might be why the rum is gone \ud83d\ude09 I appreciate the suggestion.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ef2qqcl",
+   "x": "This happens all too much. The game cannot keep up with so many actions especially if ur ping is bad",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edaxifb",
+   "x": "Find some good rats bro, and just run thru them man. I mean just plow thru them and get your sex game up.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee1k52t",
+   "x": "What\u2019s irritates me so much is that rework ideas like this do all the work for ubi, yet they still won\u2019t do it.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:edyjgkg",
+   "x": "Your brain is confusing itself. Try not to think about it too much. It's.. real weird to consider.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:train:edpbur4",
+   "x": "Now THAT'S a victory royale :)",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:edc4vte",
+   "x": "Just out of curiosity... What was the opinion?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:ee8y2lh",
+   "x": "Best I've ever had came out of a Disney cookbook my daughter brought home from",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efblksq",
+   "x": "Well, that depends on what you mean by cwisis.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edud0wo",
+   "x": "Haha good theory but not the case. I'm completely aware of when I'm intoxicated or not.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:edpdgqb",
+   "x": "Rethink your body! With type 2 diabetes, you can loose your lower limbs thanks to peripheral artery disease!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:efgykp2",
+   "x": "Fuck man I didn\u2019t plan on crying in my cube today",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:ed4coog",
+   "x": "That really sucks. How old is your baby?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edwizpd",
+   "x": "Sweden is projected to be a third world country within ten years.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ednh02t",
+   "x": "not defending [NAME] - just pointing out *one* of the reasons folks may disagree with slapping the socialist label on anyone left of neolib scum",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:eel59qd",
+   "x": "Wayne\u2019s World actually did make queen \u201cmainstream\u201d again. Bohemian Rhapsody charted for a while after Wayne\u2019s World came out.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeze41v",
+   "x": "Niagara region getting hit hard",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee8r4na",
+   "x": "Best of luck in your career :)",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:train:ef4tc4d",
+   "x": "The 205 guys didn\u2019t come to play, they came to slay!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:effum99",
+   "x": "I leave for three weeks in Morocco tomorrow. Excited for the 80 degree temperature swing.",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:edqpw04",
+   "x": "That's gonna be a no from me dawg.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed9p5uk",
+   "x": "I\u2019m already close to 50. It should be getting really interesting about the time I die.",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:eddda0c",
+   "x": "Fucking hell! I've been out there protesting orange people all this time. I need funding for new signs!",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:eeqnn73",
+   "x": "This makes two times in the last 4 years that the #1 high school football player has came out of New Jersey , the other being [NAME]",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee7k99j",
+   "x": "Even if I would get 100 bucks for downloading and playing I wouldn't touch this crap piece of forced romance with baby inside.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef7aoqo",
+   "x": "Thank you ladies !",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:edv0snc",
+   "x": "I hate when that happens.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:ef65hjl",
+   "x": "Bumper is cheap, at least you alive. Perspective.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edtuuu6",
+   "x": "1. Left tiddy 2. Right tiddy",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edmvddt",
+   "x": "Australian here. I hereby agree that this does in fact provoke nightmares.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:eezoc14",
+   "x": "You're still going after this man, you posted from your alt account, give it up and take the L. It's not emasculating at all.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:edz4k8j",
+   "x": "Happy birthday!! Lots of love and hugs from a stranger in Hanoi \ud83e\udd17\ud83e\udd17",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:edaefqz",
+   "x": "The duck looks very dignified. Some might even say he looks presidential.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:efev8rz",
+   "x": "They are too busy getting murdered and mugged to give a crap about all these vigalantes",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edm3fpq",
+   "x": "Love it.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:eebojd5",
+   "x": "I thought sex would be a great stress reliever.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:ef9pfve",
+   "x": "Wait you confuse me , [NAME] orb can be deflected , unsure on the healing one tho [NAME] dash CD is 7 second not 11",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:train:ed6gho7",
+   "x": "Nope. You're a weirdo.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:train:edtnt2b",
+   "x": "Ehh, that was $4M on an arbitration ask. Not really out of line.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eekeqsg",
+   "x": "So I play competitive with a group of people and being the one widow is most likely fake or just wild speculation.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef30joe",
+   "x": "Have an interview in 11 hours and it's after 2 AM bet LETS GOOOOO",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:eeym5bf",
+   "x": "I thought I was done enjoying the Saints loss but this brought me right back. Great find!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eeu9ykt",
+   "x": "At least you can admit you missed it",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:edar4o7",
+   "x": "[NAME] has only missed a couple games and WCJ hasn't missed any. Not sure how you rank their top 4.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee8bg9y",
+   "x": "What is he doing here without [NAME]?!",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:eeyvd8s",
+   "x": "I love Skyline Chili but I totally understand why other people don't. Same with Imo's.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:ef9wngm",
+   "x": "Child: Dad, what's science? Dad: I don't know son, we're republican.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:train:effipif",
+   "x": "this is a fun and cute presentation etc WAAAAAAAH",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:eekieck",
+   "x": "Sometimes, a shirt is just a shirt. Do you have any reason to believe otherwise?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef5oloy",
+   "x": "Well, that sucks",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:edkol6r",
+   "x": "So pretty! Great piping!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eegb8ab",
+   "x": "This is amazing to think about and love that [NAME] is there. 10/10",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ee3nsx1",
+   "x": "Actually [NAME] had the #1 PP who bazooka [NAME] fired lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:edv2ga4",
+   "x": "That's two.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef5pow7",
+   "x": "That\u2019s the free market for you!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efewj57",
+   "x": "And I thought best girl couldn\u2019t get better. Please tell me there is one of other best girl [NAME] with glasses",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:efagr1k",
+   "x": "> a new release is imminent. Hahahaha",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:ee5cvoy",
+   "x": "What\u2019s she interested in? Has she taken any interest in games that you play?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:eefror4",
+   "x": "Wanted to see if someone *wood* eat it or not.",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edpgklb",
+   "x": "Looks like he's tired of your dad-jokes. Lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:eem7ej9",
+   "x": "Well you came to the right place",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:ef60t56",
+   "x": "Reminds me [NAME] club idea eclipse. Only open 2hrs once a year. $5000 cover charge.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eex2bl3",
+   "x": "I didn\u2019t realize people cared so much about phones.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:train:eetfjjw",
+   "x": "His video is definitely against the rules.. He literally asks people to spam oh yeah yeah everywhere",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:ef1og6l",
+   "x": "He sounds exactly like my type of dude looks wise, but woof. Nobody wants to be around someone that unstable. Glad you made it out alive.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eets55x",
+   "x": "[NAME] good one i like that",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:eex5ugr",
+   "x": "I've found multiple people who fulfill a specific need of mine, and I love them all!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:eeyzloa",
+   "x": "Tell him to breathe quietly during the show or else! Ha ha ha",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:eem31cr",
+   "x": "salarians don't have marriage, that's probably on account of their short lifespans.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef8e4px",
+   "x": "I hope you bundle up too, Mr. President.",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:eemvs3w",
+   "x": "Looks like a cool location.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ee6tiha",
+   "x": "Why is it impossible? Can we not manage our own education and incentivise people into the fields we need them?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edwilev",
+   "x": "I'll say no thanks to endangering others in traffic. And miss me with the \"I drive better while high\"",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:edcdq72",
+   "x": "Or saving cows",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef7v807",
+   "x": "For a second I thought he was on shrooms",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeqi1ce",
+   "x": "This isn't normal. If he's this way now, can you imagine later on? Time to move on girl.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:train:ee8ocln",
+   "x": "[NAME] is happy.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef9vmgq",
+   "x": "Security camera on the floor? Nah.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edbhejw",
+   "x": "Israel is only demonized because they DEFEND themselves from their neighbors who OPENLY admit they are dedicated to the destruction of Israel and the [RELIGION] people.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:edl3r57",
+   "x": "I would take that deal. We could however eliminate the hatch & noed so there isn't a reward for bad play.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeqr1ex",
+   "x": "Pretty fucking brutal when your starting front court is 0-10 from the field. Whatever. I figured we would split this back to back anyway. Good game for our big 3.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:edh5uhe",
+   "x": "Took me a few time watching it to realize that was a man and not a child.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:train:edswvhg",
+   "x": "Since no one posted it yet",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edsx8jz",
+   "x": "Thanks, I hate reposts",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:eem96ru",
+   "x": "Funny. He said the same thing to me. I don\u2019t even have a daughter.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:efesnqj",
+   "x": "Why didn\u2019t she celebrate, she redirected that one in!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee23jji",
+   "x": "I hope one of those staffers manages to find the tax returns [NAME] has been looking for since 2016!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:ef3adfc",
+   "x": "Reywalker fans are setting themselves for another heartbreak then blame the director afterwards.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edc4ord",
+   "x": "What are these words? I'm so confused.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:train:eds54o5",
+   "x": "I need this in Canada geez",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee9paqb",
+   "x": "Yet, here we are, a whole sub full of people who seem interested in the stupid things incels say and do... \ud83e\udd14 /s",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:edq3d91",
+   "x": "poor [NAME] is in jail now for assassination.",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:train:edej2s9",
+   "x": "I'm infinitely more interested in why the Physique one has an extra like",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:edrrrp5",
+   "x": "The Imperial is the best gay bar in Sydney. PERIOD.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:eewept3",
+   "x": "[ALL]: Guys werewolves aren't real. [TEAM]: They are real.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eetoal3",
+   "x": "Right now I'm listening to Stand By Me, I'm liking it",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:efbyki8",
+   "x": "A divided Korea, is a divided Asia. The day Korea re-unites, will be the day Asia gets back control of their own destiny.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee60q8u",
+   "x": "No faith! Shame!",
+   "y": "embarrassment"
+  },
+  {
+   "id": "goemotions:train:effs1ll",
+   "x": "We're not roasting you. That's not how it works here. Go get help and feel better then come back for proper roasting.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:train:ed2l9is",
+   "x": "Your LPT is to save money by not buying cords but instead stealing them from work?",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:train:eeuqcmv",
+   "x": "Go fuck yourself.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:efbgm9l",
+   "x": "I disagree. Every starting receiver [NAME], [NAME], and [NAME] will have over 1k yards on the season while [NAME] cracks 2k.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:ees923d",
+   "x": "That's really interesting! I've seen that happen before too",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:ee0kv21",
+   "x": "I un-ironically love that song",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:ee7oyt1",
+   "x": "wow octane is pure garbage lmao",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:efa4mts",
+   "x": "np, good luck",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:eed1128",
+   "x": "OP and wife probably have other areas that are private. Sometimes it could be our dreams that even we don't dare speak aloud to ourselves.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:train:ef5btbv",
+   "x": "i live literally around the corner, not the best food but i think they make dumpling pizzas there",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef7ityh",
+   "x": "Your dog is soooo cute",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:ee0qtvd",
+   "x": "Sounds good ya I'll have to listen to those. Thanks",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:effjejw",
+   "x": "People are legitimately monsters.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:eeagku6",
+   "x": "For those interested, Three Arrows has a great video debunking the \"[NAME] were leftists\" lie.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eemlzsi",
+   "x": "I love this pic... believe me I am up for some reason my hands on you.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:edxfrfx",
+   "x": "Do you remember if [NAME] was carrying a white piece of paper? Oh yeah...you don't forget a thing like that...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eehjyx4",
+   "x": "what\u2019d he say?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:efa36cl",
+   "x": "Wish I could vote this up 1,000!",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:train:ed8prm1",
+   "x": "He insisted on a monogamous break and I agreed.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:edxzekv",
+   "x": "All it takes is a single touch to get me out of my armor and in my underwear?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef0clne",
+   "x": "Mad at [NAME] for what she consensually agreed to",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee72smd",
+   "x": "Ha that\u2019s amazing you may know my little brother he graduated around that time name is [NAME]",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eesngoy",
+   "x": "Downvoted for pointing it out, too!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edm4kwj",
+   "x": "Or men! no homo",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eee05vf",
+   "x": "Oh you hunt deer, I\u2019m white I hunt n words",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed24bw7",
+   "x": "I am afraid to look, but my morbid curiosity draws me to ask.",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:train:ef6u3t1",
+   "x": "HaHa... Earnin' and Burnin'! Snappin' necks and Cashin' Checks! Cheers, brother!!!",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:ee65em5",
+   "x": "Aww, look at you still wearing your hospital bracelets even.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:edpa9ef",
+   "x": "We are all [NAME] on this blessed day",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee2vt8y",
+   "x": "I guess [NAME] has something he wants to tell you",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed9v2fq",
+   "x": "I know and I really genuinely wish there was something I could do or say to help you take this pain away and to help you feel better.",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:train:eecuz47",
+   "x": "Oh man, I didn't expect that: It kept rolling on his face!",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:ef4kl86",
+   "x": "Dude is hilarious",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:ee6ewou",
+   "x": "Sadly, he seems immune to bans. He also dodges them with alts like [NAME]",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:train:ednhcog",
+   "x": "I don't know. I really don't know. Rest assured, it probably won't reproduce.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef31bgw",
+   "x": "The Palmer Report makes up crap and spreads conspiracy theories. We shouldn\u2019t be promoting this guy, he\u2019s just playing to our biases.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee3ry1n",
+   "x": "She could and should pursue modeling! It seemed like every time she was on screen, my sister and I were saying how effortlessly beautiful she is!!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eejbqjt",
+   "x": "This literally made my day!",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:ee10zff",
+   "x": "Wish a cute girl would stare at me.",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:train:edli3u9",
+   "x": "My god. I'd place that upside-down on the table and walk.",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:ee5jt54",
+   "x": "See her recent article in The Atlantic, in addition to what the other person who responded to you said.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed7lkjb",
+   "x": "Thank you so much. This is really valuable information!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ee0wdfl",
+   "x": "nah man im just shook and dead\u2122\ufe0f",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:eehvib4",
+   "x": "I'm gonna say that I hate Randazzo's because of their terrible icing. Haydel's is decent and ships.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:train:ed37m5w",
+   "x": "Wow, this is why I never want to become a parent.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:train:ef6b87x",
+   "x": "Of all the people in the world, I honestly can't believe that Reddit hates [NAME].",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:ef83stg",
+   "x": "People who attack vigilantes.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeeltk7",
+   "x": "Then she tries to just blow it out. Yup, that should work.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eehcwep",
+   "x": "You are wrong.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:effsrc0",
+   "x": "He was cut yesterday, unfortunately",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:train:eenvfxe",
+   "x": "What if the meal didn\u2019t consent to being cannibalised?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edfdbjp",
+   "x": "I find it hard to say \"no\" to anyone, but I knew if I didn't, he would have done exactly what you said.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:eern7al",
+   "x": "It's not funny, but what do you mean?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:efazvv5",
+   "x": "But the panther saddle is sexy af.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eepkyu8",
+   "x": "Love your /u/ so much.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:ee9q98r",
+   "x": "Happy cake day!!!",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:eeee9cn",
+   "x": "No they didn\u2019t. The asterisks on the name indicate that that is the registered name you have on your rewards account.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eedk26n",
+   "x": "You have to sneak up on the flame by approaching slowly.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:train:eeyceqm",
+   "x": "As long as you\u2019re not being manipulated into having sex it should be fine.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eezeu0b",
+   "x": "Viva la tank",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edot3om",
+   "x": "I was eating watching tonight's episode. OMG I never will again. You all know what I mean. The opening scene!!!",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:eeay63w",
+   "x": "It is much more fun in story mode",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eew1xwo",
+   "x": "These moments happen. Even if he was hella cold when he got home, you dont threaten a man. He may be stubborn enough to call your bluff",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edgyj24",
+   "x": "I think that making someone an approved submitter might get around that. Not 100% sure though.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:ed9enb5",
+   "x": "How did such a veteran make such a rookie mistake",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edkywav",
+   "x": "I know to you Professor, break time is nothing. But to me, it's serious.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:eejjhbs",
+   "x": "That\u2019s...not even close to being an accurate comparison. What point are you offering by doing this?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:ee4mczj",
+   "x": "I'd be pissed off if I was a [NAME] who voted to remain in the UK & then got shafted by brexit..",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:ef79g98",
+   "x": "[NAME] would benefit if he could help end the broken two party system.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:train:edmd1re",
+   "x": "Imagine this spreading big time, pressuring them into opening the stadium against us so they don\u2019t look like cowards, only for us to thrash them again",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ede6ts6",
+   "x": "This actually happened but no one clapped",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:efcbaa0",
+   "x": "But if you made that joke about other groups, you would be strongly condemned.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:edk25ul",
+   "x": "Beards are great for stimulating the lady parts.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ee5argh",
+   "x": "[NAME] and [NAME] were the ones I had in mind, but I'm not surprised they're not the only ones from what I've heard.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed2knj9",
+   "x": "It's really baffling, they had the perfect template with the Master dialogue in FO1 but they manage to completely butcher it.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eezz1zn",
+   "x": "hes doing it for his kid",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:ed50ig3",
+   "x": "All ur damage should have overflowed.. So just choose the best looking one.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:train:edpsjaz",
+   "x": "Although strange sounding at first, the objective names from BF1 really grew on me.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eevicpm",
+   "x": "Thank you :D",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ee95h38",
+   "x": "Missed opportunity to put [NAME]",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:train:efh93th",
+   "x": "This is something that's not brought up enough.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:train:ee4ks45",
+   "x": "Lol, how much XP you get for that?",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:ee32d6z",
+   "x": "Sure, rape isn't caused by poverty. You can compare poor whites vs poor hispanics too.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:ee3raie",
+   "x": "His interviews are so awkward",
+   "y": "embarrassment"
+  },
+  {
+   "id": "goemotions:train:edoalkb",
+   "x": "The real bad beat.",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:ee5gov9",
+   "x": "Wow. My first comment here (I think) is met with hate! Ouch!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:ed9wp1v",
+   "x": "What I figured but needed some clarification. Thanks!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:efdr1bj",
+   "x": "Are you serious? The entire site determines what to show you based on upvotes.",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:eep9bqw",
+   "x": "I felt a great disturbance in the Force, as if millions of voices suddenly cried out in terror and were suddenly silenced.",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:train:ee3bbe3",
+   "x": "Clearly you aren\u2019t \u201ctoo fine for online dating\u201d.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eekfam2",
+   "x": "Thank you. We\u2019re seven months into reconciliation. We definitely had HB for the first couple weeks as well.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ef67mkc",
+   "x": "Such a beautiful cinematic shot.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eeq4ja6",
+   "x": "and everyone else is worried about themselves not paying attention to you",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:train:ee1h74t",
+   "x": "You can literally see where Bugs Bunny\u2019s arm was out of frame from the photo she cut it from.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee7ofgh",
+   "x": "No way that was word for word. While I admit that wasn't original, I typed that from memory.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeyfdlk",
+   "x": "I resent being lumped in with the group you are referencing, but thanks for sharing.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:edm71ws",
+   "x": "Hey guys. Just made some dinner. Came to see the game and check ohhhhh my god.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:edfuiql",
+   "x": "Looks gorgeous on u \ud83d\ude0d\ud83d\ude0d",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:eegnsh3",
+   "x": "He landed badly on his shoulder at full speed. Definitely wasn\u2019t nothing",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee5xvhd",
+   "x": "You're clearly upset tho, you're not doing a good job proving your lack of caring",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:ee9gubo",
+   "x": "Yeah, why can't a guy get regular coffee anymore? Keep your crappy organic frappa latte and get off my lawn, sonny!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ednjjfw",
+   "x": "You\u2019re absolutely correct",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:edz80lk",
+   "x": "For art? I think it's kind of silly, but it's also fun. Let people live :P",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:ee09s5o",
+   "x": "I was really hoping this was real like",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:ee0r31u",
+   "x": "Only good commie is a dead one.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eev6c13",
+   "x": "Thank. Regardless, the fact that you can stay at 1mg kpins is fantastic",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:efbi53d",
+   "x": "I like to think they put that joke in because of the meme",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:edhvwaz",
+   "x": "At least this makes me feel better about not being photogenic. It\u2019s the cameras fault!",
+   "y": "relief"
+  },
+  {
+   "id": "goemotions:train:eet3r84",
+   "x": "Sadly the same way know people who know people and being in public. Maybe an online game with chat like league or xbox",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:train:ef60240",
+   "x": "Bring them into your home, feed them, love them and have a sign made that says \"cat sanctuary\" and hang it above your front door.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:eeekpbx",
+   "x": "Same. Ugh",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:train:eem8zzm",
+   "x": "I'd be ok. I rarely wear the stuff..",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef64n55",
+   "x": "You are so ugly even tears wont show up near you",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:train:ef62tc3",
+   "x": "Just don't stop with the damn good cooking though please lol.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:edtkg4f",
+   "x": "You forgot about Argentina, 30k people died here because of the USA",
+   "y": "grief"
+  },
+  {
+   "id": "goemotions:train:ee5mm39",
+   "x": "Didn't he steal something ludicrous like a diamond ring? Like is he a cartoon bad guy?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edh82ah",
+   "x": "It\u2019s shame that despite the years of dedication, persistence, and hard work. His efforts are reduced because of his height.",
+   "y": "embarrassment"
+  },
+  {
+   "id": "goemotions:train:edepcm0",
+   "x": "Ok thanks for your help!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ee4dtda",
+   "x": "Nice, i have the crown help me and the 309. Can you compare it to those?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:efavbv3",
+   "x": "Was antisemitic rhetoric a problem in Nazi Germany? You're saying this question is the same as cheese tasting purple?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efbqts8",
+   "x": "C1,2 7.30 pm [NAME] to [NAME], \"I how how you can throw down\" HAHAHA!!!",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:edkiyro",
+   "x": "Lawyer up bro and report him!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efge66t",
+   "x": "What about hot water?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:edgos69",
+   "x": "I am so terribly sorry you lost your dad to this horrendous disease. Judging by this photo, he had a terrific smile.",
+   "y": "grief"
+  },
+  {
+   "id": "goemotions:train:eezv451",
+   "x": "What the hell? Why can't people leave this place alone? They make good pizza. That's it. It's a pizza shop.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ed152md",
+   "x": "[NAME] is great and all but him and ab need each other",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeb64gj",
+   "x": "If you attach barbed wire it will require the person breaking in to have a pair of pliers to break it down.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeyif0i",
+   "x": "And ammo?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edco2wn",
+   "x": "Cool. Hope they intended to clean it up but this kind human beat them to it.",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:eeqvog9",
+   "x": "I think this is the first time I\u2019ve ever seen this joke.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:train:ef7ez24",
+   "x": "The best album.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ee46x73",
+   "x": "We literally share a parking lot with a bank and I get people asking me for change all. The. Time. I struggle.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeq9w20",
+   "x": "I think a lot of people don't understand how personal certain questions are and think just because they have one it's okay to ask it.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edpqds0",
+   "x": "At least he didn't knock himself out on the ground....",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edpz9it",
+   "x": "I wanted to bring to others' awareness here to the site and its absurd name. I've removed the link now above.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:eeqvwi1",
+   "x": "[NAME] comment has me laughing",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:eecteoq",
+   "x": "Don't go pushing your shame on others. I pull my weight my dude.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:ef4tymt",
+   "x": "\u201cPeople said I was stupid for stretching out my lobe so far that it ripped. Well who\u2019s stupid NOW?\u201d",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:train:ed8bwby",
+   "x": "I want to come back as a tree",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:train:eexdffo",
+   "x": "nah me good",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee3hgw6",
+   "x": "I am still just a little salty that he isn\u2019t.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efblc9j",
+   "x": "This primary doesn\u2019t deserve this nice birthday.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:train:een4bz6",
+   "x": "You're a [NAME], wizard.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:eefnrz6",
+   "x": "Sending love! Feel free to update me on progress if it helps! illegitimi non carborundum!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:ee4zgk8",
+   "x": "The salt throwing emote is hard to misinterpret lol",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef4723o",
+   "x": "Hope [NAME] is ok to play but if he needs to rest that hand then that's what he should do...",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:ee2dniz",
+   "x": "\u201cI\u2019ll never have a playoff mandate\u201d go fuck yourself [NAME]",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:ed0o80s",
+   "x": "The Wall requires taking land at gunpoint, explain how that isn't tyranny",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eedmyes",
+   "x": "From where I was it looked like the plane banked right past the 505 on its second pass through downtown. Crazy.",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:edygvqq",
+   "x": "Bro thank you for what you do, and keeping the roads clear so I can make money, thank you",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ee5gt11",
+   "x": "Oh no!",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:train:ef74g5u",
+   "x": "Better than selling our souls for a fucking trophy",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:efext79",
+   "x": "This is the best news I've heard in weeks. Source: Albertan where scum like wolves of odin are multiplying like fruit fly's.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ed751w9",
+   "x": "Congrats. But that\u2019s a new level of oblivious. Sheesh.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ed5n80i",
+   "x": "I'm running low on everything to get 60. At high im getting 40+, its still an improvement imo. :P",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef941y4",
+   "x": "is there any specific reason it can't be kept in Perth? the donations page doesn't give away much",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:ee8nz8h",
+   "x": "Thanks. People on the sub are unreasonable. They think [NAME] is worth so much yet won't give up much for [NAME]",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:edd142e",
+   "x": "Did we see the same scene? [NAME] takes it like a champ. You *gain* points for turning her down.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:efc0n90",
+   "x": "Thank you, I love Heart and Zeppelin and haven't seen that till now.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:efepbfx",
+   "x": "Yikes at that title dude",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eenvj8r",
+   "x": "Watch the Hulu documentary as well. They interview [NAME], and man is it fascinating to watch him backpedal basically from the second word he utters on camera.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:edft22w",
+   "x": "Agreed. Personally I don\u2019t understand meeting up for just sex, but I still don\u2019t judge those who do it.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:eez98br",
+   "x": "It's a trendy thing to do.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eesd3xv",
+   "x": "Lol. That's exactly what I said. Yep. That's it.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:train:eer8fa5",
+   "x": "I'd love to hear a man explain why men do this",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:train:eeb1gq5",
+   "x": "I\u2019d be cautious about making such an assumption is mine",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed2oq3z",
+   "x": "No, because I don't have to. This is an \"Everyone else\" problem.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ef1ev5e",
+   "x": "I believe in traditional gender use in language.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:train:eesotyo",
+   "x": "Did you hear about that old Italian chef? Sadly, he pasta way.",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:train:eeeapmn",
+   "x": "How close a friend ? Acquaintance friend.. close friend.. close to someone else in the band ?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efbs1vb",
+   "x": "Genetic science is changing the jewelry game?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:train:ee696n5",
+   "x": "nice ideas! looking good.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:train:ee9fchp",
+   "x": "Just tagging along for the screenshot. As you were.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eepwcay",
+   "x": "But they did they say excited to bring their current roster to Columbus...",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:ed39wzd",
+   "x": "Yeah no problem. Here is the link to her sons foundation.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeenwax",
+   "x": "How right you are.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ee77sou",
+   "x": "Here we go, ya'll ready for WW3...this time we're the baddies!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:train:ee1naj7",
+   "x": "Thanks, I'd never heard this information. Only \"humans have the best endurance\"",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ef8w613",
+   "x": "At least this person sounds like they don't want to be fat. They just need guidance m",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:eeutxsu",
+   "x": "Ahem....Repost Alert!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed67csi",
+   "x": "You forgot the /s friend.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:efg0klt",
+   "x": "Okay, thank you very much! So we are off the deep end of Riverdale logic here.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:train:ee5etqh",
+   "x": "[NAME] can actually be accessed via the DC universe steaming/comics service",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:train:ed1fij7",
+   "x": "Please respect our sub's rule against belittling [RELIGION].",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed7kjyz",
+   "x": "WHAT?! You dare insult the band of gods?! Typical teen, I hate my own generation! *screams in 16 year old*",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:ed8ei53",
+   "x": "You're in for a treat- enjoy :)",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:train:edp2271",
+   "x": "Do it :) You\u2019d make my day!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:train:ed2qniy",
+   "x": "SUFFER MORTALS!",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:train:eesed8q",
+   "x": "[NAME] never suited up for a Dodger affiliate.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed2nfse",
+   "x": "same, if you breath oxygen you only deserve to get shot and raped.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:train:ed0hfi1",
+   "x": "I come up and hug her and say good morning, usually joke around about the dog or something. Nothing negative really",
+   "y": "caring"
+  }
+ ],
+ "val": [
+  {
+   "id": "goemotions:val:effrs7q",
+   "x": "Mind if I use your allegory in my classes? It's perfect.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:edlyqkr",
+   "x": "That's a bit tricky to pull off",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:val:ee3yvwm",
+   "x": "The UK government's No Deal plan is basically to do exactly what they would do if the withdrawal agreement passes, with some caveats, I believe.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edj0v4a",
+   "x": "a celebrity i like had his appendix out and tweeted about how surgery left him with an ugly belly button \ud83e\udd23",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:val:ed8dv0o",
+   "x": "If you are reading this have a nice day!\\xEF\\xBB\\xBF",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:val:edl0oct",
+   "x": "oohh, that makes a lot more sense now, thank you kindly",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:eef7kgx",
+   "x": "37?? He looks 47. Hard life...drugs and alcohol.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:val:eduoihe",
+   "x": "We're going in a couple of weeks. It was easy to get her to go and she wants to",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edabf13",
+   "x": "He gets paid to hate them... what's hard to understand?",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:val:ee3so5l",
+   "x": "Ha, that would be a novel experience. He'd better let me deal with it.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:val:ed5ssis",
+   "x": "It happened so fast I didn't even have time to be scared.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:val:ef8a6e0",
+   "x": "Attempts [NAME] rant -> Proceeds to attack all of East-Asia",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:eegj1ea",
+   "x": "I tend to invalidate my feelings because I\u2019m always worried that they\u2019re going to think that being silly, I\u2019m always struggling with it",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:val:ed1me0x",
+   "x": "You should find that for us. Also normally higher profile guys like [NAME] don't actually participate in the senior bowl",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edap85r",
+   "x": "Lol just reading that url makes it obvious you linked to some partisan hackjob.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:val:eea69xu",
+   "x": "Thanks. I needed this reminder today.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:ee7t6zk",
+   "x": "I was expecting a fun game about dolphins once upon a time...mistakes were made.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:val:eeglmin",
+   "x": "Okay, so the wording didn't matter because she was already too into you. Still nice, thanks.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:eevnmt2",
+   "x": "Oh I see what ya did",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ee1r7x8",
+   "x": "She\u2019s horrible",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:val:edbkck7",
+   "x": "Thanks man. Thought that counts.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:ee1rghi",
+   "x": "He sounds amazing. Congratulations for finding that one!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:eda2ojj",
+   "x": "Sick burn. I like it.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:ee8wihv",
+   "x": "No. [NAME] can't do anything to me because he does not exist. He is just a chatacter in a book.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:val:eemqpdd",
+   "x": "Only \u00a344m? Not enough.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:val:ee8p971",
+   "x": "Eh, we all pay for sex one way or another. More power to you.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edu6hca",
+   "x": "For fuck sake... just go and remind them it's the quiet train!",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:val:ed9pzs8",
+   "x": "It does indeed. \ud83d\ude0f",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:val:edlp66i",
+   "x": "Yes, but shockingly that was the first post of hers I\u2019ve read in years that didn\u2019t make me want to claw my eyes out.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:val:eds0erm",
+   "x": "That depends on the country and the state (if in the US.) You don't even know what continent they're on.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edxq0f2",
+   "x": "Probably left the crusts on ! Borderline abuse right there !",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:eey3eho",
+   "x": "Yep. I found out that a member of the school board is upset about something that happened with their own child, and wanted access revoked for teachers.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edk08kd",
+   "x": "For me, she looks happy and nervous as well to meet to her future husband\u00b4s family.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:val:eeifzor",
+   "x": "Okay cool. Gonna drive home from the hospital.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:val:ef9vqcg",
+   "x": "I love how this sub is gender less",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:val:edssl90",
+   "x": "Skittlez, I'm really proud of you. She's been jerking you around for ages! Stay strong, honey, you got this!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:edoqlf8",
+   "x": "You have so much to learn my sweet summer child",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ef4kwga",
+   "x": "Nice vid, is this a modded server? I see that sexy G36...",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:eehpkuf",
+   "x": "That does make sense. I just hate that it led to him dumping me over them.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:val:eeankkh",
+   "x": "Nope. Are we at the name calling stage? And here I thought we were getting along.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:val:ed68c2a",
+   "x": "[NAME]. I still want her to come back to be a [NAME] ally and fight with [NAME].",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ef4d2no",
+   "x": "Just ask if she wants to go out sometime. It doesn\u2019t require this much thought",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:val:eda6xsa",
+   "x": "I took a nap with my boyfriend this evening. It was really sweet of him to just let me rest, you know? I feel you.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:val:edv0f25",
+   "x": "Alright Nice thanks",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:efcr0gc",
+   "x": "\"You're going to get behind our anointed centrist establishment candidate and you're going to LIKE IT!\" How did 2016 turn out for you again?",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:val:eeafgnu",
+   "x": "supposed to be brain ache but I am too tired with all these losses i have",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:val:edklzdx",
+   "x": "[NAME] is doing that since season 1. Even [NAME] commented in S1 that everytime sometimes is up, [NAME] inserts herself into argument. It's her MO.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ed24wv0",
+   "x": "Agreed to your statement",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:val:eesdu1x",
+   "x": "So sorry for your loss.",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:val:ed9vzc6",
+   "x": "This did not age well lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:val:eelizkk",
+   "x": "You're 17....calm down.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:efg3clo",
+   "x": "I love them",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:val:ed0y6j9",
+   "x": "These people project so much, I'm surprised they don't work at cinemas.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:eevq4j1",
+   "x": "? ur slide is right stick",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:val:ed5g82p",
+   "x": "With Firing Range and Seaside having 2 variations, and everyone voting to replay them every time...It already feels like this",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ed7ccmu",
+   "x": "My bad, second time today I have been pulled up with have* after should. My bro slang coming through in my grammar.",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:val:edruw98",
+   "x": "Fuck a TD. I just want to survive [NAME].",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:val:eebxklz",
+   "x": "Man\u2019s a dreamboat. An absolute moisture factory.",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:val:edkoii9",
+   "x": "That sounds awful )-: I'm so grateful that my parents and therapist want to let me figure this out with minimal \"supervision\"",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:val:een73qk",
+   "x": "That\u2019s nightmare fuel right there",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:val:eehji7g",
+   "x": "I really miss AG",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:val:edbc6vs",
+   "x": "You don\u2019t understand the design of our government.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:val:edbwmhc",
+   "x": "I still think we didn't give the guy a fair shot to coach.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:val:edohlc7",
+   "x": "Do yourself a favor and protect your credibility by not arguing in favor of a terrible hire.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:val:eeo249z",
+   "x": "That sucks! Your lady giblets are NONE of her damn business. Does your BF at least try to curb her mouth?",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:val:edztq7l",
+   "x": "But what is with that shirt?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:val:ee73v9y",
+   "x": "No offense, but you are jumping in conclusions that may be as incorrect as blaming [NAME].",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:val:edpoy77",
+   "x": "\u2620\ufe0f I felt his pain!!!\u2620\ufe0f R.I.P. furry giblets!!!!\u2639\ufe0f",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:val:efgb529",
+   "x": "They could've added two dots and a line and it could have been better",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:een5w36",
+   "x": "Oh sorry- to be clearer, I meant everyone not on the APP looking for a scooter will get sick of seeing random scooters.",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:val:eewj8x7",
+   "x": "This is the most perfect , and fitting meme in this sub",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:efb8bfh",
+   "x": "Tbh if they were hopped up on drugs and harassing employees and customers alike, I would have just called the fuzz anonymously.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:eeorxi6",
+   "x": "Remove one D and this becomes a lot worse",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:val:ed91gzi",
+   "x": "~~macri gato~~ Also, nice to see Buthan there",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:val:eeob3yo",
+   "x": "Right. The comments people buy gold for astound me. I\u2019ve seen some dumbass comments get gilded then comments that deserve it get nothing.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:val:efe01hv",
+   "x": "SWOOOSH!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ee5h9d8",
+   "x": "They feel soooo good on TBF",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:val:edcbftr",
+   "x": "@ the corner in Litchfield is really good and it\u2019s in a picturesque area on the Litchfield green",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:efejdom",
+   "x": "Thanks, so that's not what I need then.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:eenqffs",
+   "x": "i got kangaroo from the meat guys over in U district at University Seafood and Poultry. they have tons of exotic stuff",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ed73hii",
+   "x": "The biggest problem is measuring IQ in some universal way. The tests all have built in biases about what the author considered intelligence.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ef5x6k7",
+   "x": "It\u2019s not even an argument, it\u2019s just a quote with a stupid voice.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:val:ef9q8uu",
+   "x": "Ok. First I've heard pregnancy helping with tips. Thanks for sharing.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:ef47nlb",
+   "x": "Yeah, fuck you for enjoying music! I'd love to see your collection.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:val:eczuvim",
+   "x": "6 and he died of cancer iirc",
+   "y": "grief"
+  },
+  {
+   "id": "goemotions:val:ef8dqqe",
+   "x": "The miracle of life!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:ef5fb12",
+   "x": "But that sounds yummy.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:val:ed5jywc",
+   "x": "Great quote for a fictional universe in which you can speak with ghosts of the deceased. Sadly doesn\u2019t offer comfort here.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:ee8cnva",
+   "x": "Same, I always disliked his \"thuggish\" personality and popoffs on stream but he seems like a genuinely nice guy.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:val:edsltsg",
+   "x": "Good news everyone!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:val:eepucy9",
+   "x": "I'm either an optimistic nihilist or a pessimistic existentialist. Only further readings will tell!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edeh53r",
+   "x": "Not even going to open the link. Already know I agree with Sloss.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:val:ed5k6dt",
+   "x": "ill [NAME] has already phoned his imaginary boss in for sick leave, [NAME] the [NAME] has patched ASDA. Man the Twitter barricades: they\u2019re coming!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edzeaz7",
+   "x": "You are disgusting.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:val:ef04est",
+   "x": "OK, thanks.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:val:eerdryr",
+   "x": "And riding one makes you look like a man trying to be tough during his mid life crisis.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:edolgbp",
+   "x": "Very good comment!",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:val:ed2tcfe",
+   "x": "A SWEDISH penis enlarger pump? make sure you read the instructions by austin powers.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ed2no0v",
+   "x": "So you're stuck in #3.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:val:ed7x15c",
+   "x": "He did not cheat on you. He ended it with that other woman before committing to you.",
+   "y": "neutral"
+  }
+ ],
+ "test": [
+  {
+   "id": "goemotions:test:edenhhr",
+   "x": "shockingly close to reality.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edmuxrd",
+   "x": "Thanks very much, so do I! :)",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ederqwi",
+   "x": "Because it was a common age for women to be engaged and married at that time.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eehm1c1",
+   "x": "Fair enough. I considered it malicious compliance because I followed the letter if the rules while purposely not following the spirit.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edaw77j",
+   "x": "Was he transporting animals?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:efdygcn",
+   "x": "[NAME] is an awesome film school...not surprised this came from Dodge",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ef03lcq",
+   "x": "Its more about Russia not making such overtly antagonistic statements about Iran.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eegnufg",
+   "x": "Whats your height and weight out of curiosity?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ed41kh0",
+   "x": "Hey it\u2019s not bad though! Quick recovery, just follow their rules! Good luck!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:efbc6ip",
+   "x": "That\u2019s because [NAME] thinks he\u2019s the man oin this team. [NAME] I can\u2019t wait till he\u2019s gone",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eda23xf",
+   "x": "but it's [NAME] saying it so sorta disappointing",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eesstwu",
+   "x": "That's too many pills",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edff8lo",
+   "x": "I actually felt my ballsack jump up a bit when he face planted",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed9xr9z",
+   "x": "Well ya ideally should be cleaning piercings with sterile saline anyway sooo.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edrjkoy",
+   "x": "He knew what you meant. He pretended to be confused to save face. that\u2019s disgusting...",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:eemni1u",
+   "x": "I always give my disclaimer when he asks for my phone number. I understand and respect my situation could be a deal breaker for some.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edtgrhv",
+   "x": "what the fuck do you learn in first grade that\u2019s so important anyway?",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edci7fb",
+   "x": "Praise the [NAME] for REALITY! WOOF!!!!!",
+   "y": "relief"
+  },
+  {
+   "id": "goemotions:test:edekjf0",
+   "x": "There is clearly something really goddamned wrong with the policy then.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eegt26p",
+   "x": "wait they actually lost lmao. i stopped watching halfway cuz i thought SPY had it in the bag ^^^^andigotmywatchrewards",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edpt47k",
+   "x": "I\u2019m sorry but [NAME] has better memes",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:ee52emp",
+   "x": "Well duh. The Chinese government control all Chinese language media in New Zealand. That's a fact.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ee5c4dn",
+   "x": "That was what was most nauseating for me honestly. Not a single period used once.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:eeq0hvh",
+   "x": "middle of lane is dumb that\u2019s where all the oil pools, lane split seems like no one likes it but that\u2019s more understandable",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ed6i4ri",
+   "x": "[NAME] is known to make a short video hella fucking long. Not many want to see even more people do that. I'll stick to [NAME].",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ednq034",
+   "x": "Thank you. Edit: I have cancer now",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eekdt3e",
+   "x": "The best LGBTQ+ FILM i have seen in years.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edgnky5",
+   "x": "Yes! These people are allowed to vote and drive and do other things that affect our lives!",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ed4m0qz",
+   "x": "My husband and I have been circling the drain for years. :(",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:efdqjsb",
+   "x": "Worried me there",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:edw7914",
+   "x": "If you have any other links handy I'd love to see them.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ee8a7k2",
+   "x": "I definitely saw a tweet where someone threw their razor in their toilet. They\u2019re gonna have to fish it out sometime...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efel74t",
+   "x": "Agreed. There is r/clevercomebacks but this is just not even that.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ee0mk7b",
+   "x": "I'm concerned for my fellow redditor. You seem to not be feeling well, and hallucinating. Shall we have a mod come check on you?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eebxhxb",
+   "x": "I just physically *shuddered* at the idea of redoing middle school..",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:edsax4n",
+   "x": "xD Add it to the meme list guys",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed7xq99",
+   "x": "What's your source for that? Just curious (and yes I know it sounds like a tired contrarian statement).",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eeiu4ae",
+   "x": "I find this aspect of the law so ridiculous. I suppose pepper spray is lethal to people with respiratory conditions like asthma or certain rare allergies.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ed8z3iv",
+   "x": "[NAME] was awful last season. Let's sign [NAME] instead.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edw65t1",
+   "x": "Because there's such a thing as \"too good to be true\" and some people are still skeptical of that.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4rjse",
+   "x": "Actually there were blacks in the SS. Kind of an odd analogy.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eegcof4",
+   "x": "I have stories about some, lived in one that was $3500 a month and you had to sign a 3 month contract. Also not covered by insurance",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed2fq86",
+   "x": "I would love a game with either of these two!!! 2nd choice being Caracalla!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ed7bpr1",
+   "x": "Goodbye my tank commander!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eer7q6k",
+   "x": "If this happens in my dream then I will get up and do this.",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:eeyfudv",
+   "x": "He's really likeable but has some flaws. I hope I'm wrong but i don't see him being a phenom like [NAME]",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:edfhagx",
+   "x": "His plan would have worked if [NAME] was not teleported by the writters for that dramatic (And nonsensical) part of the episode.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eena42i",
+   "x": "Ohh.. Thank you!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ef45pxs",
+   "x": "Surprised to not see Three Arrows on the list when he went from no videos at all to over 100,000 subscribers just in the course of 2018.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:eeii5r5",
+   "x": "Yeah, I'll admit I like Kuzma. [NAME] does kind of remind me of a less talented [NAME].",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed5r0i1",
+   "x": "What about from the POTUS?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eef732o",
+   "x": "Tbh, I think that sub was created because they got bodied here in arguments.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee83x46",
+   "x": "She's still looking for her [NAME], maybe? :)",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed1dgap",
+   "x": "Hoping LSU can kill 2 minutes and 20 seconds of clock here and not let UCF score more...",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:efe39wm",
+   "x": "[NAME] instead of [NAME] for me, but glad to see [NAME] is doing well.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:eedb4yi",
+   "x": "He was so close to me x",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edvk5pr",
+   "x": "I just want tk be a random scumbag",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:efg8nxz",
+   "x": "Welcome to The Church of Jesus Christ of Latter Day Saints, where families can be SEPARATED forever",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee7kl2a",
+   "x": "It was a tweet a while back.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ednif10",
+   "x": "What's the streamer's name? I want to find the aftermath of this",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ednsatv",
+   "x": "Cinesphere and Trillium Park are both fantastic spots and I see absolutely zero reason to change them.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed70f6w",
+   "x": "[NAME] wouldn't breathe the same air as an anti vaxxer, don't slander her like this.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eczkg1x",
+   "x": "they already ruined their own lives by having an affair. the other spouse knowing is just a consequence of their selfish actions.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ee4yow2",
+   "x": "Open a ticket and wait. These next two weeks will be very telling. All we can do is wait.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed42h26",
+   "x": "I am embarrassed to admit that I was shocked to find out that his books all had the same exact weight and that you knew what that weight was...",
+   "y": "embarrassment"
+  },
+  {
+   "id": "goemotions:test:eewu1km",
+   "x": "I'm in the UK dude. It's happening everywhere and most people are either busy hating or living in a bubble so are oblivious.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed3l8bw",
+   "x": "I'll see what I can do, thanks man.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ed4tda4",
+   "x": "Actually that specific detail is one of the few you can actually use as Lucio. Because it has a horizontal aspect you can wall ride it.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee8mjqp",
+   "x": "It's sad how long it took me to get that. Haha got em",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:eerudzj",
+   "x": "You seem pretty upset about this. It's not an email it is a formal filing. It doesn't surprise me you don't understand that though.",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:ed5u01p",
+   "x": "not writing some stats today [NAME]? just curious xD",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:edw2xc2",
+   "x": "excuse me what. [NAME] played midfield pretty much the entire half of last season for Liverpool",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eea97o5",
+   "x": "Let's kill and eat them all. That'll stop those damned animals from deforesting my forests",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eehujyb",
+   "x": "[NAME] fucking practice and watch some tutorials before fucking up a $100 bottle of French champagne",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eczscqr",
+   "x": "Hysterical!!!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed79rh8",
+   "x": "You didn't watch it to the end.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eexpbb0",
+   "x": "I think [NAME] said it best. When two people watch the same video and see completely different events....there's no fixing that.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edncf9f",
+   "x": "Wow, 5 downvotes in 3 minutes. Go you!",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:ee78yiz",
+   "x": "The Lidl ones definitely don't taste like Weetabix, if they are make by Weetabix then they must be using different stuff!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edduyro",
+   "x": "Waiting for both of these things is torture",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edohpus",
+   "x": "So they're just not going to change it like they did in the Louisville game? That's cool..",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef3gmtm",
+   "x": "would love to see a win here",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:edc8jzv",
+   "x": "I punch them in the throat before they get the chance to speak.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ed2igms",
+   "x": "Oh my [NAME] I just noticed this too! I just rewatched it recently and noticed him just drinking some tea next to [NAME] and [NAME].",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edd3lzb",
+   "x": "We know blocking [NAME] was [NAME] choice because he said it was.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef4eh5e",
+   "x": "No offense taken, and I agree with your last statement.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eeepjgl",
+   "x": "Thank you for the support!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edc7mxw",
+   "x": "I want Cowboys and Bears to win so the Raiders draft picks are at best picks 25 & 26",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:eda0l6x",
+   "x": "Sign my name to it too lol it was so awful we deserve pain and suffering for that!",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:ed0dijv",
+   "x": "I now live in the Mediterranean, which is nice.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ee90w9r",
+   "x": "They are both owned by the same parent company and they probably wanted to get their money's worth since Taco Bell isn't really prevelant in EU",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee6b97a",
+   "x": "[NAME] is still mad at [NAME] either way.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eenz3h9",
+   "x": "Should I watch this? Will it aggravate me?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ee9lgzk",
+   "x": "stay strong!",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:efcwt1n",
+   "x": "I'M ON A HIIIIIIGHWAY TO HELL",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee6ezx6",
+   "x": "Thanks. I'll be phoning the psych tomorrow (maybe) about med increase since I'm on the lowest anyways.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee1rkwi",
+   "x": "I can't imagine buds being very hard to find in Hawaii",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edvawr9",
+   "x": "I'd enjoy a nice warm hug. Along with a delightful conversation. But that works too.",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:efh4i9q",
+   "x": "This is honestly the cherry on top of the cake with this story. That's absolutely hilarious!",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edqpmkt",
+   "x": "HER VOICE IS SO GOOD no wonder she likes phone calls",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed9ldgu",
+   "x": "I've done this my whole life though...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eecnxq7",
+   "x": "We're not exactly short on white homophobes either though.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edl6ox3",
+   "x": "Same old b.s.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eff040g",
+   "x": "Very cool.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee3o8d7",
+   "x": "> It's not like Bonds use was worse or anything list would beg to differ.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eetgbyi",
+   "x": "Kick him out. Overgrown baby.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edjdk01",
+   "x": "Then do lemon tek....trip last 3-4 hours but is very potent",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef86g11",
+   "x": "That's a weird way of spelling Disenchanted",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:efcy3uj",
+   "x": "If the answer is No, the kid dies. If the answer is yes, the kid also dies",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eee427l",
+   "x": "I mean, she is",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eehbfdr",
+   "x": "The god of metal does not approve",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edlvms5",
+   "x": "I'M MR. [NAME]! HOW DID WE GET ROPED INTO THIS?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eeznkcf",
+   "x": "(i'm tickled to see the tag Kalamity catching on around here)",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eexokuy",
+   "x": "Thank you! I ended up assigning a dbq and paired students up",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eeie58f",
+   "x": "Personally though I like to think of myself as a normy or a snowflake just without negative correlation. C;",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eczghwg",
+   "x": "Not alone my friend",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eexljrs",
+   "x": "Rest in peaches J2D or whatever his name was, nice meme",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efgkaee",
+   "x": "On to the next one!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edgk0rz",
+   "x": "Oh look, they\u2019re little footballs!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eed7qb0",
+   "x": "I'm more interested in why there are goldfish in the picture...",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:edhqcy6",
+   "x": "Youre right...shes one of my least fav characters. I think they use her as a straight foil in alot of episodes.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edn3kz9",
+   "x": "Now I know where to do stag party for my friend, finally.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ee400k7",
+   "x": "And no fall damage",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed4qfxg",
+   "x": "Since you called me out for saying that I am defending the attacker, then just point out which sentence I wrote led you to that conclusion.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efh7js0",
+   "x": "Kind of strange when one country was nuked and the other wasn't.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed9n6zg",
+   "x": "just wait till [NAME] gets his less than 10 years deal.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef9471y",
+   "x": "This is a new level of entitlement. THE BATHROOM IS OUT OF ORDER! What makes you so entitled to use an OUT OF ORDER bathroom!",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edt9oo2",
+   "x": "Meh, it just keeps players from diving in taking stupid damage. (At least it should.)",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eefmlnv",
+   "x": "She\u2019s sexy I\u2019d hit.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eczszn6",
+   "x": "Go play Farmville if you can't keep it up.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:efdwddq",
+   "x": "I agree with your guy. Sex can sometimes improve with the adulterous partner, because he/she feels desired and sexy again.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ef76wjr",
+   "x": "And they won\u2018t until it hits them - or not even then, somehow blaming it on others too.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eehvsaq",
+   "x": "That's a lot of words to say \"I'm upset that women don't want to date me.\"",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:edljwii",
+   "x": "No. It\u2019s slower and takes more calculation but it can be done. That\u2019s why it should be practiced.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edhuxz1",
+   "x": "Mostly because they're not completely stupid. They don't have the support in the senate to pull it off.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:efeq6yg",
+   "x": ">Dumb, but wonderful. That's my kind of a pet. Silly,soft and adorable.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ee2pt5b",
+   "x": "I did this v recently and now my legs are covered in ingrown hairs >.<",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edlrjtg",
+   "x": "I pulled over at a Walmart on my way home from work to chat with all you beautiful faggots while I listen to the speech.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efeeasc",
+   "x": "Thanks. I was diagnosed with BP 1 after the hospitalization as well.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edf9nth",
+   "x": "How tf do you not expect people to find them they're the first things that show up when you search joji",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edthdsn",
+   "x": "That took a turn.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edjfjqz",
+   "x": "Why would they stop magicking away their shit. That seems more practical than a giant plumbing network.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eegqlt6",
+   "x": "Ah yes, downvoted somebody for being different. Ever acceptant.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeqai17",
+   "x": "Before.revolution can happen in the streets it first has to happen in their minds - Stuck Mojo",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edt9nrx",
+   "x": "Me too, I just stood there clapping the whole time.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eeh3fac",
+   "x": "Done. Good riddance. Thank you for your comment",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eepwsnq",
+   "x": "Is this about [NAME]?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eevddj9",
+   "x": "I dunno. Backhanded compliments in girl world are like professional sports.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efh5w08",
+   "x": "Lawson\u2019s Sip of Sunshine! Excellent Vermont beer.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eff2ct1",
+   "x": "2 more trae assists pls another 3 would be delightful as well",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee3qxfa",
+   "x": "This viral video of her gets posted every once in a while too: Her legs are ridiculously strong.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee9248r",
+   "x": ">While Austin is a great city that should embrace its first major pro franchise, What is this conformist nonsense?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeetsyl",
+   "x": "Why do you keep going back the them? Why should care about hillbillies?",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:eeoipmw",
+   "x": "GO SUB TO HIM HES THE BEST",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edokegg",
+   "x": "America is not a country, it's a fucking business. if you have zero money, no one cares about you.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edqpzth",
+   "x": "Not really, more of a fence...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eetbdl3",
+   "x": "She\u2019s way too gangly to be thrashing around - I was waiting for her to take out a light fixture.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee6eyoy",
+   "x": "Sorry, realized I hadn\u2019t answered the question lol. Was typing that when your response popped.",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:ed529aa",
+   "x": "A bash that doesn\u2019t guaranty anything? Isn\u2019t that a bad thing I mean it\u2019s one of the complaints of heard about lawbringers shove",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:efdk5pm",
+   "x": "I never went back to the post to see if it was BOA, but I\u2019m not surprised if it was. That was my first guess.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:eeosp04",
+   "x": "Reminds me of the podcast Welcome To Nightvale.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ed5c5qg",
+   "x": "Ty! I was going crazy tryin it, canging things... i'l wait then :-)",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eeq7qd2",
+   "x": "LOL, level up your life. My life is already at up level :))",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:efdtoze",
+   "x": "She voted against the $700 billion budget last year. Her national security views are kind of hazy overall though. I don't know much about them.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edpcfiz",
+   "x": "I sort of did lol. I think what I mean is that you cant look at it as an alternative to rdp",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:efa4vwq",
+   "x": "That\u2019s a pretty high amount to pay per week over here, don\u2019t know about the us though.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ee3f3rb",
+   "x": "Works for me. The video is called : The great porn experiment | [NAME] | TEDxGlasgow",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efbmf3m",
+   "x": "Better than mine.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:edcm8gf",
+   "x": "UNLESS THEY ARE ABUSIVE OR IT'S AN LDR!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed4mye9",
+   "x": "The black beans were there hidden within the rice!! :) gotta love those legumes",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eewk9e0",
+   "x": "Thanks you!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee67x4u",
+   "x": "Did the words get unbanned?!",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eeexmdr",
+   "x": "I was about to explain that the one with 8 h's was taken until I read your username. Beautiful.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efczfib",
+   "x": "We were all that way when we were 17 too",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edcqwfw",
+   "x": "[NAME] is a damn fool. No wonder his ex-wife is his boss and his babysitter.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee2ioqu",
+   "x": "You can't choose what genes you pass on.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edoce1w",
+   "x": "that offense averaged 20 points a game. the same as this year and look where we are.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef8y338",
+   "x": "What happened in his personal life? I know he had a bunch of head injuries; is there more than that?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ednrzku",
+   "x": "Yep. In Sixth grade a boy named [NAME] just stabbed me in the stomach with a pencil.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edbc8d6",
+   "x": "I saw that comment and wondered if someone was going to post it here. I almost feel bad. Maybe they\u2019re lonely.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edm7czd",
+   "x": "I love you like a love song, baby. And if you know that song, it's now in your head.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ef5htv6",
+   "x": "Shes 43 with 4 kids. That's so far past the wall it's not funny.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eekmrgr",
+   "x": "Doing something you don\u2019t like can be hard for anyone but if you just keep your end results in mind you can do anything!",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eejxciz",
+   "x": "You think people want to marry me. Joke's on you homes.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:efgto6z",
+   "x": "We should have just taken him regardless and told them to deal with it but we also might not have [NAME] if we do",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef629xy",
+   "x": "This is a hate sub",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eemb8z7",
+   "x": "Then you get home and realise they managed to bill you for the booze. That's half your winnings gone.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efed1vi",
+   "x": "Now go to Gulag!!!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eezrf5u",
+   "x": "I feel like its got to do with the bad desync in the game right now.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ed42oct",
+   "x": "I loved [NAME] as much as anyone but he started to become really inconsistent in his final stretch here before he ended up in Charlotte.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edlghte",
+   "x": "I agree. His parents were very supportive then. When they did a cast change, they decided to make his parents jerks!",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edostdm",
+   "x": "Lol maybe he is not but I think my point still stands \ud83d\ude04",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ee93vfb",
+   "x": "So you\u2019ve never had a fwb situation and if you have it made you worthless for a real relationship to other women? Hope this goes both ways",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ee5bnyw",
+   "x": "This seems like a good as time as any to ask, what's some hype super robot stuff to check out? I've only ever seen Gurren.",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ed9tqt3",
+   "x": "It\u2019s amazing how buggy this game is. Itd [NAME] buying a new car with most of the parts broken. We will fix it eventually.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eeztbjr",
+   "x": "I get wound up over completely imagined conversations too \ud83d\ude05 I'm trying to meditate and learn to stop myself from going down the rabbit hole.",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:efcmsgh",
+   "x": "Looks like goodfellow",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edhkbec",
+   "x": "Not sure, I'm not good at expressing my feelings, and sometimes I get angry and say things that very hurtful",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eeahpqt",
+   "x": "They put whoever has the highest gamescore on a winning team that night, and that happened to be [NAME]",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeugkmd",
+   "x": "> His face, mate. He thought he was a goner. Properly lol'd at that and reading all [NAME]' bits in his accent",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:effm9ct",
+   "x": "[NAME] loves rui too afterall",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edsafjm",
+   "x": "I once went alert on N1 and killed 3 people.. 2 maf and a doc. Doc got resurrected later thankfully",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ees8pe7",
+   "x": "As a Kentucky fan I\u2019ve watched [NAME] all year and he is legit. Just wish there were a scenario that GB could pick him up.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efausjt",
+   "x": "Take your pick bro.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee0psvl",
+   "x": "So happy for you :)",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:eelekdj",
+   "x": "But you ARE!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed5u0qn",
+   "x": "I didn't read the entire article. That's great. Thanks for letting me know. Peace and happy 2019",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee7toae",
+   "x": "That was my mistake. It should only show your First Name and The 1st letter of my last name.",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:edarftv",
+   "x": "Oh I wasn't offended. ITA with you on the rest.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edoglhv",
+   "x": "No response after a week? That's something to worry about.",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:test:eebhxqu",
+   "x": "When her daughter says she wants to take all the weight from her and put it on her own body so her mom can go outside and play \ud83d\ude22\u2764\ufe0f\ud83d\ude22",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eczc44a",
+   "x": "Let's get things back on track! Happy new year!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:ef4hqt0",
+   "x": "Haha, looks like it.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edu6bfe",
+   "x": "Oh I know. I was just pointing out that our current number one has consistency issues as well so we are used to it.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ef57u8z",
+   "x": "These were one of the worst commentators I have ever been forced to listen to. The jokes were so cringe-worthy.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:edtikix",
+   "x": "I heard the ostrich was sick.",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:eek6a3n",
+   "x": "They call it the hub and spoke system. They neglected to include a wheel.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edjycmm",
+   "x": "I've just listened to it on my way from school today! [NAME] anatomy introduced some beautiful music.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edaf7ls",
+   "x": "I just saw this on netflix..... Now I'm Watching it... Then you post this.... It's like we almost watched it together...",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ef0vhlz",
+   "x": "Oh y\u00f3u!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edl0ut3",
+   "x": "Nope, works just fine. Was just there.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eerq2nh",
+   "x": "PC Plod. The old bill",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeixbxm",
+   "x": "Didn't even take a sip of the wine, and he still got wasted.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eemar47",
+   "x": "Dude your source on the school says they would investigate. Not a condemnation. Not in any stretch.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edxtibo",
+   "x": "Funny how we get more anxious about our heroes than their victims",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edmqf2v",
+   "x": "Your smartly worded refutation of the whole of the rest of Christendom has swayed me completely, Rome is the only true home! Hurrah! Hurrah!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:eetlh1q",
+   "x": "well we all know what a complex meal sandwiches are! hahaha",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edygcq1",
+   "x": "What a legend",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edw2r5i",
+   "x": "I believe he means he was a very pretty child to become otherwise after puberty...",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edabm5a",
+   "x": "4 5 everybody in the car, so come on let's ride!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed0g64t",
+   "x": "Lol they\u2019re so caught. \u201cIt\u2019s not what it looks like! We hate each other!\u201d",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eerowk4",
+   "x": "NOT TODAY REINHARDT",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efcjfhv",
+   "x": "*french canadian fuck. They are the only ones who use it even though pretty much any french speaker knows what it means",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed8yx1p",
+   "x": "Most non immigrants won't do farm work for peanuts either",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef3ueah",
+   "x": "Please do. lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:efe8j5d",
+   "x": "You played torb....... that\u2019s why. Just kidding that\u2019s really weird though",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:effj51y",
+   "x": "What...? That\u2019s some real mental gymnastics to justify him assaulting her",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ed2xw22",
+   "x": "Ah yes, the United States Mutant Ninja Turtles. They would dominate every sport.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ef730h7",
+   "x": "Oh no [NAME] bb what is you doin?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edd9h8m",
+   "x": "Come on really. I\u2019m for gay rights.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eew1pd6",
+   "x": "Hey, you ever watch the sopranos before?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ed92hr1",
+   "x": "Kids are like pets. They just sit by a locked door and howl.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eekp5gi",
+   "x": "Wow. Forget the separation, lawyer up and go straight to divorce.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:eel7yir",
+   "x": "I love this post. Are you with park services?",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edbmlb4",
+   "x": "Thank you! I need to practice these things and change the dialogue within my head",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edzsn5e",
+   "x": "Truth is hate. Men are women.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edfg6s2",
+   "x": "Yep just googled it and she\u2019s freezing her eggs and telling EVERYONE how I missed this...who knows",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeg5t8c",
+   "x": "Post the shaved [NAME] bro! #1 guard all over!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edp1czr",
+   "x": "Maybe she'll finish Wardenclyffe Tower and stop Slappy and his monsters!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eexf473",
+   "x": "Swear i have seen this before? had it been reposted?",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:eei49lr",
+   "x": "Your friend must have had a horrible time writing papers if adjectives like that were off limits",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eemvyc7",
+   "x": "No no she was \"[NAME]\"",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ediagf8",
+   "x": "Op you're fine, anyone who's actually been in your situation would have reacted the same. This commentor is just trying to make you feel bad.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:ee92d0g",
+   "x": "Text ain\u2019t a great medium for sarcasm.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eealhhy",
+   "x": "Same here. I just don't understand how NOBODY at Lucasfilm said during the production, \"Hey maybe this is a bad idea.\"",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:ef54tnr",
+   "x": "I would never have believed it. Having experienced it, it is true. Completely. Different. World.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:efdn5v6",
+   "x": ">Pay workers more and charge customers less. I mean, they're a publicly traded company",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edrsavm",
+   "x": "I love that this is written on notebook paper.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edktwqm",
+   "x": "It's got what plants crave.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef3uxax",
+   "x": "It was received on Jan 25th at 9:22 am .81627 BTC and $3800. for it with a $600. fee. Happy!",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:ed2hvlf",
+   "x": "Any rap song because I hate it",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edcscw4",
+   "x": "Fixed That For You",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:ee9su7o",
+   "x": "BASED AND REDPILLED",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edlkasr",
+   "x": "I didn't downvote you but Emirates 1st class suites are ridiculously nice.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edgsl7n",
+   "x": "You\u2019re wrong. Source: I looked before I commented the first time.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edd3tok",
+   "x": "I feel like this is just a really old meme lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ee5m9k2",
+   "x": "Thanks man, I managed to feel better by letting loose with some music - definitely a *much* better way to pull out of a dive.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eerbx5k",
+   "x": "Dummy I'm disagreeing with you",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ee096or",
+   "x": "[NAME] being 50-33 against winning teams kinda suggests it wouldn't matter that much if their division were better. Maybe have gone to 7 superbowls instead of 8.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeu3o3n",
+   "x": "Before all of the BS lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:een3izh",
+   "x": "Everything mentioned below, plus when [NAME] dicey Walmart convict boyfriend changed [NAME] diaper. [NAME] found out and went ballistic, and rightfully so.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edp8l3q",
+   "x": "Worst bit is that it keeps snowballing, and growing and suddenly it this mess you can't make sense out of or clear up",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4hcgp",
+   "x": "I'll pass the \"I'm not crying you're crying!\" part. Yeah I'm crying.",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:ed157d1",
+   "x": "I feel a sense of unease tbh",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:test:eexapep",
+   "x": "I love how his armor got bigger and bigger as he got progressively fatter.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eehhji8",
+   "x": "I love [NAME] can\u2019t wait for the full circle version of him",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edwzkjk",
+   "x": "Thimerosal isn't even in vaccines anymore, due to the controversy.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edff0vj",
+   "x": "Everyone\u2019s ageing on here like the milk my flatmate left on the kitchen counter over the holidays",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eczpg76",
+   "x": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02 you got the wrong [NAME] \u2014",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efdyqen",
+   "x": "Exactly. It\u2019s all about control",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeq23lq",
+   "x": "Yeah he's a cunt but that doesn't mean he should be prosecuted for a joke. No matter how bad taste it was.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:ef3dzvv",
+   "x": "Just wait till they see what British capitalists have in store for them now we got \"arr soverinity\" back",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edft99z",
+   "x": "Difficult to see how this video wouldn\u2019t have been much more interesting if properly shot in landscape.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eddtdfn",
+   "x": "It still wouldn't make sense. The problem isn't the looks",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eed8cg1",
+   "x": "Yeah, I mean it's not like anyone else has ever shut down the Government.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eens4w2",
+   "x": "Damn [NAME] is KILLING it",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ef7e03t",
+   "x": "Now you have to make up all these downvotes with some low-hanging-fruit criticism comment of [NAME] or [NAME]. Good luck and cheers!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:eczpfqw",
+   "x": "The bottom comment: >Passing is the gold standard that determines whether you fit the social role of man or woman. [NAME], how regressive.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:eev7adx",
+   "x": "Follow rules 1 and 2 and you can have lame openers and you'll be fine.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:eetyh82",
+   "x": "Absolutely glorious morning. There is no better weather.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ef0rbe1",
+   "x": "Never heard of anything other than brain freeze. Are the cheese heads moving south?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef9vgw2",
+   "x": "I was JUST thinking about how much I enjoyed Swalla la laaaa last night too!",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:eec3w8z",
+   "x": "Please correct me if I'm wrong, but I thought that the name changes had more to do with legal issues then geographical ones.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edh5c6b",
+   "x": "There is also no dog in the white house. Why? Because dogs can smell an asshole a mile away.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eeikul8",
+   "x": "[NAME] was *actually blacklisted* by the \"victims\" but yeah *he* must have had the power to blacklist *them*... what?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eec6zh5",
+   "x": "> it will not make her look like an idiot It would be hard to make her look any more like an idiot than she already does.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edepc9e",
+   "x": "Thanks a bunch <3",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ed4a9sk",
+   "x": "Well they got removed so I\u2019m not sure if I want to see it anyway.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edw5iqn",
+   "x": "He seemed like he was about to run away and go do some meth.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eec8lim",
+   "x": "Imma say this didn\u2019t happen",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee8mtp0",
+   "x": "Hi Mom I accidentally adopted 20 traumatized nerds. -Betty Darkness Dementia Raven Way",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efgws64",
+   "x": "maybe now it'll go up to 3 an hour\ud83d\ude0e",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4mb0s",
+   "x": "Okubo thanks JP/EU for their work over the weekend on the patch notes, and then EU doesn't post their patch notes :-/",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edd71rs",
+   "x": "Thank you.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eeuua1j",
+   "x": "Pft, don't kid yourself.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edppe95",
+   "x": "She is during her week of taking sugar pills. Yea I do wish she had mentioned it anyway, I can\u2019t sleep",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:ee0a6m5",
+   "x": "Probably smashed his oil pan too, I'd give that car 3 miles to live.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeg9wj1",
+   "x": "Yeah, it's pretty funny how incapable most of them are of actual satire and subtlety.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:effjbe8",
+   "x": "Now you're appropriating the Bullingdon Club's culture.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed0eze5",
+   "x": "Before he was riding a Bronco he was riding your mom.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ee10e8l",
+   "x": "They seceded because [NAME] was elected despite not appearing on any slave owning states. How is this anything but under representation of ideology.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeza6lx",
+   "x": "[NAME] taking a backseat this episode but it sounds like he'll join the fray once [NAME] goes completely crazy.",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:edcgt55",
+   "x": "Pick them up and put them outside.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eew7qjt",
+   "x": "I appreciate it my guy! I try my best to really do research behind my opinions so I appreciate the call out.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed80l3h",
+   "x": "Unless you're the type of person who rolls through relationships every 3-6 months like clockwork",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:edulkmv",
+   "x": "Am I the only INTP here who cared about deadlines. It's how I got so good at crunch time and working last minute.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edoabf6",
+   "x": "Beautiful place, been there in September!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eenghno",
+   "x": "If this thread turns into a shitshow like the last it will also be locked. Fair warning...",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:edled8h",
+   "x": "I haven't seen a single [NAME] article. But there have been a few [NAME] articles around recently.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ee376k9",
+   "x": "And you assume they are part of the dominant culture because of the color of their skin. That is self evident racism.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeilyeo",
+   "x": "Hi 28, I'm dad!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee38rym",
+   "x": "Not my opinion either, but the soundtrack is easily one of the best parts of the game. It\u2019s incredible.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edpl1wg",
+   "x": "That\u2019s pretty accurate",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edi490t",
+   "x": "we can only hope",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:eeg9919",
+   "x": "There is no assuming the worst. Its experience and taking things at face value.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee9si6b",
+   "x": "Hi, everyone! This is my 13 minute action/comedy short film, JUICY! I hope you all enjoy! Feedback is welcome.",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:eegse5h",
+   "x": "Can Dr. [NAME] confirm this? Edit: Doesn't matter. T H I C C D O N is actually zaddy af.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edzqh1i",
+   "x": "Wow that was such a beautiful drive by [NAME]. Really wish we could see more of that",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed37lbm",
+   "x": "OMG she reminds me of Ginger from Ginger Snaps! I'm in love!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ee6p1b3",
+   "x": "We've been linking that dodgy-as-hell Ukrainian site for years, so go nuts.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edirn2i",
+   "x": "You know it doesn't use the word \"boycott\" at all, right?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed3kh4x",
+   "x": "Nasty, nasty, nasty... Really *can't* understand why she is a 300lb human. s/",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edvmuy3",
+   "x": "Ironic, since cleaning your room is what [NAME] is always on about.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef9w70e",
+   "x": "Just borrow against your 401k, it would be stupid not to. Unless you plan to retire in hell.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edezsgg",
+   "x": "Some aren't. Either way it's a mystery how they obrained so many M1s.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee61xwb",
+   "x": "If there is no goal on this powerplay it will be difficult not to be hopeless",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eelyasx",
+   "x": "This was not only true, but pleasing to watch.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:edpmh95",
+   "x": "good luck! I wish you the best <33",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:edy5lt7",
+   "x": "I\u2019d like to know too. How lucky am I that my first ever relationship was with a pwBPD. sigh",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee0ug24",
+   "x": "His smile is so damn creepy",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:ef4i1lz",
+   "x": "Why would you mention [NAME]? Lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ed91bx4",
+   "x": "Excellent, I was wondering about [NAME] the moron recently.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eesfw7d",
+   "x": "Oh, it's definitely working and that worries me a lot.",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:test:ee9ufw1",
+   "x": "Especially the Lexus peeps. Just baffles me how they dash in their nice cars.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edimk97",
+   "x": "\u201cFor the holidays\u201d you\u2019ve been in America ages Im guessin..",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eee2bou",
+   "x": "Haha fair enough. Lucky you :P",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ee1gbnt",
+   "x": "She looks like her face is pulled back with ''face lifts'' tape. Or like she's pulling back her face like that scene in MIB I.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edcgi6l",
+   "x": "Damn. I'm sorry. What misery.",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:edy1545",
+   "x": "The other person was [NAME] on Hell's Kitchen. Shot herself in 2007.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edu7o3w",
+   "x": "Is there a link for razz discord?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edl3jz1",
+   "x": "Perfect! Thanks",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eexkhrm",
+   "x": "But you appear to think you have some amazing insights on how to handle a pwBPD. Have you considered the possibility that you don't?",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efawt35",
+   "x": "Quite superpower you got there, op. Reminds me of [NAME] in Unbreakable. U beautiful person!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eee56tq",
+   "x": "I can help out, pm me :)",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef86k66",
+   "x": "I didn\u2019t know [NAME] disliked Pittsburgh so much",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:ed4bh9f",
+   "x": "Looks like a bookshelf to me",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efgo7gb",
+   "x": "That's just, like, your opinion, man",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edvbkon",
+   "x": "Wife just had our baby, and this story freaked me out. I can't imagine going through something like that.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:eekaltq",
+   "x": "Damn, [NAME] us just 2 steps behind all the time. It's just a matter of time before he gets some great shots in.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:efbqlwb",
+   "x": "Aww!! Thank you! I had fun making it, I also ADORE [NAME] \ud83d\ude0d",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eehts6r",
+   "x": "WHERE IS THE JOKE",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edpohoj",
+   "x": "Yard goats was awesome. Almost a major league feel to it when it\u2019s a packed day",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edj3f5m",
+   "x": "Holy shit bro",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eesj4xr",
+   "x": "Firemen make roughly 30000\u00a3 in UK today.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eejj57x",
+   "x": "It really sucks people are downvoting you just because they were worried about blowing themselves up just like us nova bomb users.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edhaghb",
+   "x": "This is exactly what it's been like. I feel personally victimised by it all",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:eczqqm9",
+   "x": "Adoration is definitely something I could do more of. Thank you!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eecry2n",
+   "x": ">!Did the name of the trophy gave away the twist to you?!<",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eehvitg",
+   "x": "I want to see this a a movie!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eejkbxh",
+   "x": "In my experience its always [NAME]' Mine",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeibo6i",
+   "x": "[NAME] just wants to post pics of her facetuned of herself for attention while acting morally superior to those other girls. fuck off",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edp9uoq",
+   "x": "Lindt is premium brand, im not surprised by this.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edsp4xp",
+   "x": "> If it concerns you a lot, after 3 times you can actually just register another card. Good idea.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee6hpsf",
+   "x": "I love it when kids shut down these tired lines we adults feed them. She probably needed that. Well done.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ee4sz2x",
+   "x": "Its a half baked RP. If they wanted to kill each other they oculd have just started shooting.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef16doh",
+   "x": "shaved definitely makes things more swampy for me. I need the hair to soak up the swamp",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed8urm9",
+   "x": "Smh bro you cropped the answers, I gotta know!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edlgecg",
+   "x": "Lucky for me the yellow ones are my favourite",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ef7c27s",
+   "x": "I enjoyed this nearly as much as I enjoy too many pints.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:edzmkbp",
+   "x": "It's hard to have a nuanced opinion, innit? But I don't like everything he does. This is one if them.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ed1tqle",
+   "x": "oh, my bad",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:ef12166",
+   "x": "Who says they weren\u2019t? If they were, they were probably ignored, or drowned out by the [NAME].",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eff9bb4",
+   "x": "Surely you meant isn't. XD",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4i1fa",
+   "x": "I didn't know this was a \"reveal\" he'd been talking about for awhile.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efgtm33",
+   "x": "As a Jeep driver, I constantly have to remind other Jeep drivers that 4WD/AWD only makes a difference when driving. Everyone has 4-wheel stop.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eetji37",
+   "x": "Thank god I'm not dating anymore. I wouldn't want to risk some girl I'm trying to bang seeing my reddit history.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edv7vga",
+   "x": "CAPTAIN!! ye-yeah? LOOK!!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edh94dx",
+   "x": "Thanks, now every highlander I run into tries to do it 100% of the time and I just bait them into a light parry",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eeqvyyg",
+   "x": "29 and 39. Didn\u2019t get to see my fathers parents for too long. I definitely got my condition from my Father.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eds2vl1",
+   "x": "From super smash bros melee?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eea997z",
+   "x": "No because to them this disabled boy is faceless. It\u2019s easier to digest our hate and vitriol without thinking about it.",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:eecm9y1",
+   "x": "How offensive. I, am NOT a duck!",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ee3gcs6",
+   "x": "Orange you just soo cute.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edin9x8",
+   "x": "Haha I didnt even notice. I guess it does.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eemg9u4",
+   "x": "Sooner or later you're both going to have to make some choices about your priorities.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edqugi0",
+   "x": "Good point. Thank you. My condolences for your own loss.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee1coxx",
+   "x": "Yeah you better hope. I just switched to combat pro from standard and I gotta say my builds are \ud83d\uddff",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:eexql73",
+   "x": "yes please, would make thing less overthinking and stressful",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edinn3n",
+   "x": "I think the biggest fucking thing is that apparently reaper has a goddamn family himself.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ed184ql",
+   "x": "My fianc\u00e9 and I went to a friends house and just hung out until midnight and watched fireworks, it was so chill and perfect!",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:ed5zozk",
+   "x": "Bro, he left his team in the middle of the game... idc what argument you have with [NAME] you still left your team.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eeznsow",
+   "x": "I too am a vaginal flap surrounded by useless flesh. Let us fly into the sunset and get raped.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edri2b5",
+   "x": "Over under pistons score 87.5",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eesh37s",
+   "x": "This does not have to be juice I don\u2019t think. Six months is a long time",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edkykpt",
+   "x": "I love it! Mazel Tov you crazy kids!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eed4tkd",
+   "x": "It's perfectly fine",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:efge8wu",
+   "x": "Not watched it yet pal. You?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed84nf6",
+   "x": "This would be very much appreciated.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efdxbeo",
+   "x": "I saw that fan art once, where [NAME] is drawn as [NAME], and its funny cause they're both my favorite characters in Persona and Jojo",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ed075k7",
+   "x": "It's kinda odd that people are downvoting you without providing well-sourced counter-arguments to the points you're making.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:efh4ynb",
+   "x": "Checking in from Nashville, a merged city-county that\u2019s thriving precisely because it\u2019s a merged city/county.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eeez1ik",
+   "x": "In my opinion, there should have never been a canon character... Maybe keeping it a mystery would be the BEST!",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eez8hak",
+   "x": "Somehow I got banned for replying to a troll. The mods over there have itchy trigger fingers.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eesw882",
+   "x": "Hey quick brag, this post was read by [NAME], episode 63! I'm actually really excited, he's one of my favorites.",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:efaqwhx",
+   "x": "That sounds really cool! I'll be there",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eenqt5a",
+   "x": "Loving everyone so far. This is going to be a great season.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eelh8cr",
+   "x": "Vr chat is free and you can play it without vr",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee3lolu",
+   "x": "This made me gag lol",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee0rvn8",
+   "x": "IM GOING TO GO BACK TO INDONESIA UNLESS YOU STOP PAYING CHILD SUPPORT YOU SHOULD BE SUPPORTING ALESS AND [NAME]",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eeforq2",
+   "x": "on the rim",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edem489",
+   "x": "[NAME] fucking [NAME] are you done yet racist motherfucker, you\u2019re not helping society",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:efb56j2",
+   "x": "Reads like a movie script to me.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edoejpx",
+   "x": "I already told him off and typing the number into Facebook came back with a whole bunch of nothing.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeetrf7",
+   "x": "Because she wanted to look at the American girls lol",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eefjd6c",
+   "x": "You ain't wrong",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eepff84",
+   "x": "She\u2019s gonna spend all her time whining about [NAME]",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efe367n",
+   "x": "Why did we have [NAME] that one year shoot against Draymond. I dunno because its entertainment and story lines.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:ef6t8k6",
+   "x": "i disagree with that, you cant say everyone in the country does that, you dont know every [NAME] and their entire life stories stories",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edy3796",
+   "x": "You forgot to put \"armchair\" in front of your name.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeuudh4",
+   "x": "Yeah lol, my bad.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ee72ttu",
+   "x": "This thread is loaded. Never seen so many coins exchanged at once :) it's nice to see friendly internet interactions.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edtmbvs",
+   "x": "3 under 3?! You are a true hero.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eepefiy",
+   "x": "THIS MADE ME CRY",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:edm1ttz",
+   "x": "Muddy Rudder has Irish music on Sunday evenings.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee1kg09",
+   "x": "That's the problem I'm pointing, the media use stupid clicbait names and people get dumber and dumber.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ef30dyy",
+   "x": "They always blab about IQ and other garbage but they have the intelligence of a bag of hammers.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edcj1jc",
+   "x": "On PS4 it's very toxic. I would imagine it is the same over on Xbox One aswell",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edj84ja",
+   "x": "My wife is divorcing me because I glued [NAME] face onto all of our family photos He looks good with her body",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:eda9kvy",
+   "x": "My ecology professor hated outdoor cats for that reason. They're extremely destructive animals.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eeqqssr",
+   "x": "Huskies are better than Malamutes fight me [NAME]",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edfxikv",
+   "x": "Do not use logic dude. Not cool.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edhe14w",
+   "x": "Personal insults aren't allowed around here. 1 week ban for first offense.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edgx5mh",
+   "x": "> if i no longer lived in a nuclear armed/~~major power~~ a *somewhat important but nowhere near as important as they think* power FTFY",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eex6ckn",
+   "x": "and the duck shaped nozzle makes it easy to slam entire bottles!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef25n7n",
+   "x": "I'm my parents' first and only child.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ees63et",
+   "x": "Yeah that's what I just got. Fkin annoying.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edf2v09",
+   "x": "What part of \"Yeah but still\" do you not understand dude?",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:ee78wzy",
+   "x": "Only after the initial vote is honored and brexit is implemented.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eduujnn",
+   "x": "So [NAME] is really a fan of playing the bench vs the other team's starters at the end of halves. Really finding every tanking edge possible.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eew266o",
+   "x": "Yep! The artist also has one where he's plowing a blue Incineroar and it's one of the best things I've seen.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edjp3a4",
+   "x": "It really do be like that",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eda4fz8",
+   "x": "Trier is low key an awful defender",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ed4vczs",
+   "x": "Besides a petty theft conviction out of Florida in 2003, there's nothing. No other convictions.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee2r02p",
+   "x": "Do you.....have a certificate showing you're not a donkey-brained man?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eds2a10",
+   "x": "I love this; now when commies say they had the word \"libertarian\" first, we can say we had class analysis first!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eeuhwe8",
+   "x": "Out the playoffs [NAME] already showed he can't lead that Pacers team when [NAME] went down.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eertwes",
+   "x": "Lmao the brigading is real",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edhjtlr",
+   "x": "I'd piss right on their floor. Fuck this.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eex7a62",
+   "x": "These aren't [NAME]... they're [NAME] that like to pose in the form of a hexagram for some reason",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:efe4nw7",
+   "x": "Loved it!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ef7ha7l",
+   "x": "Which one?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed52bpo",
+   "x": "PS4 with pure vanilla setting, after a little practice counter GB and feint is the easiest thing to do",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ed3cz1p",
+   "x": "[NAME] said that it was recorded the monday after [NAME], that's why his voice is like that.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeiupun",
+   "x": "Have you ever consider knocking three times and that hide and seek/stalker vibe is terrifying. It's the most disturbing thing I can link you my AR 15.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eekiyhy",
+   "x": "He must've done something real bad. I played with a guy who by all counts was an asshole but never received more than mutes.",
+   "y": "embarrassment"
+  },
+  {
+   "id": "goemotions:test:edksjof",
+   "x": "Looking forward to seeing these people have their characters die in sudden and extravagant ways.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efg6nt1",
+   "x": "All women are useless - maybe if you made better choices it would be better for ya",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edz9dt9",
+   "x": "Damn you [NAME]!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eegtsz4",
+   "x": "giving great [NAME] vibes",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edlkuf1",
+   "x": "wh is that undertale",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed4ejz5",
+   "x": "Trusting readers is something we cannot afford in this day and age.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edhqnmi",
+   "x": "Things were significantly worse back then than they are now.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:eemwklm",
+   "x": "I have my kids signal ba\u00f1o, the letter T in ASL so they don't disturb the class while asking.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edijcfx",
+   "x": "Ghostbusters 2: ghost-bustier ?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed8yt80",
+   "x": "Sorry you had to live there. Good news is they are demolishing it in 2020.",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:ed7101k",
+   "x": "No point in getting rid of Keemun for another Keemun.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eda765s",
+   "x": "[NAME] gimmie more, [NAME] more. \u201c[NAME] is making you all this money and all you do is talk crap about her.\u201d",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edoifzo",
+   "x": "This is gonna get worse before it gets better.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edxcm6p",
+   "x": "You're* Stay in school lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eeyygnj",
+   "x": "It's a contract / vendor management position more than anything",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeatwen",
+   "x": "[NAME] can be my friend!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edm3oea",
+   "x": "Probably also saves money. An extra 3 napkins you dont use each time multiplied by thousands of people per day adds up quick",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edoy5ok",
+   "x": "Blow me you feckless moron, I was out of state.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edftlbc",
+   "x": "... that's simply wrong.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edifeiq",
+   "x": "When they hire him",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4v3ts",
+   "x": "Alright now you're intentionally misinterpreting what I say. Whatever.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee8dbvg",
+   "x": "I\u2019d love an \u05d2\u05f3\u202c\u05d5\u05dc\u05d9\u05d0\u05df if you have time! Good job keep up the hard work",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed4eola",
+   "x": "Can holiday just stop fucking shooting? I can\u2019t wait till he gets traded.",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:edhuw7p",
+   "x": "> [NAME] That is going to get sooo confusing if he does join our division.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:edxfzjt",
+   "x": "Just in time to get excited for a mediocre Twins season!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:eek92cf",
+   "x": "Cool. Good luck!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:ed2a1zc",
+   "x": "I like your style, let's not wait on any historians to miss any opportunities.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edsvfti",
+   "x": "Pretty sure you could do that with a cargo ship too, so I'm not sure I buy that argument.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:eehx3hl",
+   "x": ">tfw she was explaining to him what a nuclear explosion would do",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ef14jkh",
+   "x": "I got a lot of withholding to throw me into anxiety.",
+   "y": "nervousness"
+  },
+  {
+   "id": "goemotions:test:edk7tzi",
+   "x": "\"I'm here for the strings\" I like this.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eew47wk",
+   "x": "I cant think of anything funny to say so upvote to give me free karma",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edc0gv5",
+   "x": "I loveeeeee Perth!!!! Why isn\u2019t anyone else gushing about this town?",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eelehyb",
+   "x": "The constant pressure definitely isn't helping. I'm already on anti-depressants, but I am terrified of PPD.",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:efd3b7n",
+   "x": "No it doesn't. It's a lie. [NAME] is not far right. The US hasn't \"installed\" anyone",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed7bg31",
+   "x": "Feeling is exhausting. They used to feel those things and now they feel nothing because they're so burnt out and tired",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ednkk2n",
+   "x": "Sorry my teams gave you your only two losses this season ;)",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:eejyd2o",
+   "x": "Omg yes!",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ed3mf1l",
+   "x": "I wondered where the quote about \u201csupporting your azz\u201d and was very pleased to finally find the train wreck that said it.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:efdzhjo",
+   "x": "Well I heard advice everyone to listen to this episode it was extremely interesting.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ef5y9zz",
+   "x": "It\u2019s not even bad. Some people love dark humor, especially when delivered in a super serious way.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edg6ig1",
+   "x": "Ah, yes. Again with those goddam ballbusting monkeys. If I had a dollar...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef1r7bj",
+   "x": "I'm not saying to hate them, I'm wondering why this sub just started worshiping them.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:ed2g211",
+   "x": "Oh my [NAME] why did I look",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edsoyjt",
+   "x": "That's literally impossible.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eemtapo",
+   "x": "What the fuck is this about?",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eelisuj",
+   "x": "I love your art style, that looks fantastic!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ed0i4fk",
+   "x": "I apologize, that sincerely was meant for Askreddit. If you look at my history you'll see that's where I always post. My mistake.",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:eeqta1y",
+   "x": "Don't kink shame",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ee1e4w3",
+   "x": "What do you think women do? I\u2019m quiet as a churchmouse when I mastrubate, too",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edraswx",
+   "x": "[NAME].",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edd0t0r",
+   "x": "100%. Please ignore him. He's annoying af and survives off attention",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eeavssc",
+   "x": "Don\u2019t wait. Take control of your life back and leave. You know that\u2019s what\u2019s going to happen.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efbk1f2",
+   "x": "Look on the bright side. I dont know what your bright side is but just look at it.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:eelpp19",
+   "x": "Still helpful. Thank you!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee0kauc",
+   "x": "smell that? desperation. You can smell it.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edmjk91",
+   "x": "so wont back up your words? thats how i thought this would go.justifies *everything* I HAVE SAID.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edh4s1c",
+   "x": "I agree that you need more time in the later turns. But most games it feels like people wait until it is their turn to start thinking.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ed70zjm",
+   "x": "Shouldn't be getting downvoted that's exactly what I thought the motive was",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4fdho",
+   "x": "Via Napoli in Epcot is amazing, but no garlic bread (the pizza is great though).",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ee1n5o5",
+   "x": "I look at him as a performer but he's still human tho.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef17w5q",
+   "x": "Your name needs some work LOL",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eeuvx9l",
+   "x": "Cheers! :)",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edyoe9t",
+   "x": "What camouflage?",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:eeu6561",
+   "x": "If she deleted your Snapchat just because you showed up to a bingo, then it seems she's a bit of a bad person",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:ednw91y",
+   "x": "Thanks! I had a more standard name but then realized I didn't want to be findable on Reddit.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eekz0vq",
+   "x": "This is the greatest thing I've read in my entire life",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eeitn01",
+   "x": "Not at all. It's great of course for financial reasons, but it then makes me worried about how much time she'll have for a relationship.",
+   "y": "sadness"
+  },
+  {
+   "id": "goemotions:test:ee4xci5",
+   "x": "I literally didn\u2019t but ok",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:eerjou4",
+   "x": "Never let facts get in the way of a good story.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef91a2o",
+   "x": "But a worker who earns wealth can invest it and become a capital investor. In that case he is literally providing the capital.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edqc1yz",
+   "x": "This is really helpful to point out!!",
+   "y": "relief"
+  },
+  {
+   "id": "goemotions:test:eelv98w",
+   "x": "Damned asshole trouble maker!! Someone has mummy issues. \ud83d\udc40",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ef41lgg",
+   "x": "Oooo I see, I was hoping it wasn't a troll thing, it seemed really tasteless.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ednk0nk",
+   "x": "Feel free to leave.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edeo0a6",
+   "x": "Everyone started making remakes. Here is my favorite Lineage, too want, but why? People who love this game will also play it",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edlaoo8",
+   "x": "Same here. I had a lot of swelling but not abnormal pain.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eetd9cu",
+   "x": "This almost certainly should not have gone to OT. SEC refs are bad CBB refs are bad",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edn18fn",
+   "x": "It's not a world view. It's a single position on a single subject.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efcsh3f",
+   "x": "And I thought Honda Civics smell bad on the outside!",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:edkk0e0",
+   "x": "This made my rainy day",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:ef0e4ep",
+   "x": "They cant see me, bc I cant see them!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeadc3r",
+   "x": "They both have water wings on is she trying to kill them",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efah9rb",
+   "x": "Lol i got bottled by one of them in a brawl with a bunch of the nazis",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eeptzv7",
+   "x": "I think it's time to let him go, for your life's sake!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efh6oic",
+   "x": "Everytime I get to hug someone.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:ed1pp1w",
+   "x": "Is this a mood?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efgeqx2",
+   "x": "i should just quit yikes",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efaqexv",
+   "x": "I like it",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:edmbwve",
+   "x": "Garlic butter baked chicken.....put garlic butter on chicken and bake.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edt9956",
+   "x": "Weird, I checked again and it works for me now. It wasn't the first few times I tried to click.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edt2deu",
+   "x": "I havent done a full rewatch since the finale. I think I might be ready",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:efbzsc2",
+   "x": "Ah does look fun",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eejmvk0",
+   "x": "i got the auto reply a day ago",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:eezkc62",
+   "x": "ok? dont really know what that has to do with it. [NAME] designs the offense, [NAME] just runs it",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eelmnid",
+   "x": "Kinda reminds me of that pluto pic from nasa",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ed3slrg",
+   "x": "1.283 on a comment but I don't really go after normal posts for karma",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed0doqm",
+   "x": "You don't have to watch it if you don't want to. Nobody is holding a gun to your head.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee7crld",
+   "x": "TeamViolet going strong fam!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ede5aoj",
+   "x": "Matchroom squad dismiss [NAME] as not existing anymore, the sky media influence is scary",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:eelr0wx",
+   "x": "I stand corrected. As I said, wonderful charities. I will always enjoy GDQ, just not revalant to my experience.",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:efegrrd",
+   "x": "How dare you! Don\u2019t you know seatbelts cause autism!",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eek42mp",
+   "x": "abattoir = slaughterhouse",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edvqpif",
+   "x": "for full video",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edpr4pz",
+   "x": "Oh yeah. Here's hopin to Persona next.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edb7a8k",
+   "x": "Into another environment?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef9e6q1",
+   "x": "You also can\u2019t prove it happened so logically this doesn\u2019t exist and is a paradox that never happened therefore pi = 3.14159",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ed86t6r",
+   "x": "Weird as I do know I've seen CoC waste/recycling services trucks picking up bins as early as 6:30AM.",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:eenppj1",
+   "x": "You have a talent use it, take your time would love some pop kids melodies etc subscribers will come for sure",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eeeublc",
+   "x": "Less than 75 years ago my grandparents had swastikas burned on their front lawn in South Carolina after fleeing from Germany.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efh991r",
+   "x": "ironic/profoundly tragic. tomato/to-mah-to",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeggspj",
+   "x": "Child labor laws are ruining this country",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:ee5j15q",
+   "x": "Exactly. We\u2019re only here for the money, assholes.",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eezro69",
+   "x": "Honestly could be faster to just install ublock real quick.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef5r1ke",
+   "x": "She sounds like she could be depressed. People who have depression need care, love and help to get better, not internet shaming.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:ee511ut",
+   "x": "Utah is a beautiful state. I\u2019ll give you that. I spent a week at Bear Lake and it was pretty amazing.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ede611b",
+   "x": "\u201cI use to work here and I remember our policy was this!\u201d Did I nail it?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed27iy5",
+   "x": "Ok, thank you and thanks for the LPT. Cold leftover food is great sometimes like cold pizza, cold meatballs, etc...",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eeuia26",
+   "x": "At least it isn't too terrible? Actually it's not bad at all. Still VERY delusional!! Good post",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eeqw4lv",
+   "x": "I just unassigned and left",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ef9o63l",
+   "x": "I meant I wouldn't bring up wanting it to be vanilla and changing terms.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:efbq35w",
+   "x": "Aw thanks!!!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eempnn3",
+   "x": "As soon as I read the title the music for this game started playing in my head.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edwe3w0",
+   "x": "So can we all collectively accept that [NAME] has a high placement for this week? Okay thank you",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eezsr2a",
+   "x": "Soooo [NAME] is f**ked",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eelmvui",
+   "x": "Ok google it then. \ud83e\udd26\ud83c\udffc\u200d\u2640\ufe0f",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eetpais",
+   "x": "If he moved on, it\u2019s time you do too. Plain and simple... your 15 years old... lots of time to find someone new.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edp8x4k",
+   "x": "Hmm... [NAME] looks like [NAME] from Nickelodeon",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edahqgq",
+   "x": "See my other responses",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee8nf52",
+   "x": "Get ready for another wasted season",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eefbq4h",
+   "x": "You're in luck!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed7wzat",
+   "x": "No I am still friends with the person I value his friendship he can just be...judgy?",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:efg4yc0",
+   "x": "Me too buddy",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eewp4up",
+   "x": "Thanks for the clarification, appreciate that.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eec1l0d",
+   "x": "Furthermore the kids are staying with you and wife can move out of the family home and back in with MIL.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef29fk2",
+   "x": "One of the most posted things on reddit. Please delete",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edbiw5b",
+   "x": "We just let a guy go last month - voluntary resignation. He was a great worker but didn't want to train others.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efgk4br",
+   "x": "Awe that one was just for me but I really like the post",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eetydf3",
+   "x": "I'm glad you did because this was the comment where I stopped my fast scroll haha.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ee6e7v1",
+   "x": "You make it hard",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edu3ej8",
+   "x": "Yea... I'll have to pass on the carpool with a username like that",
+   "y": "desire"
+  },
+  {
+   "id": "goemotions:test:eczjbdy",
+   "x": "I despise [NAME] and all his cronies",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eefiteu",
+   "x": "If we're talking about the person in the middle, that's a man. [NAME].",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeqeawv",
+   "x": "At the same time, if the camera quality is so shitty you can be certain the mic is too.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeay7pk",
+   "x": "Ahh, so the exact same place he was last time. wonderful lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ed8id0h",
+   "x": "Wonder what [NAME] [NAME] thinks about all this",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edjcfwz",
+   "x": "[NAME] is fucking destroying Bama and I LOVE IT",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:eczfs6b",
+   "x": "Incredibly frustrating.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edj2w4y",
+   "x": "Ghost them. It\u2019ll drive them crazy and give you the satisfaction",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef8yr9t",
+   "x": "Wait, they're not? *looks closer* Huh.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edg2u44",
+   "x": "Hmmmm this is so familiar but I can't quite put my finger on DJEEEOOOWWWOBRRRRBRBRBRRGRRRRRRDRRRRRRJRHRRJRRERHRJRGRHRRJRHRHRBRJ",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:efb7e1k",
+   "x": "I was in awe the whole hour I spent in there.",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:edc4l1j",
+   "x": "It's like an Arts school but with dangerous, easily weaponizable spells being flung all over the place!",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:ee7hgcm",
+   "x": "> you're probably a little bit of a closeted nazi yourself. I'm just SHOCKED that someone named [NAME] might be a fascist",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edn8uyh",
+   "x": "And the ability to get time off for all these trips",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edtbcto",
+   "x": "Highgate Hill! Close to westend and has a lot of cute houses. :)",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef0ec3b",
+   "x": "100%! Congrats on your job too!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eeyvqsj",
+   "x": "I saw it when it was at the Mackintosh Church in Glasgow, it\u2019s pretty impressive.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efa5ht4",
+   "x": ">cat beby the fuck is wrong with you",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:ed2bfov",
+   "x": "The jockeys one is amazing I don't know what you're talking about.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:ee931e5",
+   "x": "Okay but how about someone who doesn\u2019t believe the Wifi signals are going to kill us?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:ed9o2lu",
+   "x": "[NAME] and [NAME]. [NAME] podcast is great.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ef7odkl",
+   "x": "This response is highly unexpected yet logical. I\u2019m fixin to chew on it for a spell.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:ee2lo8r",
+   "x": "Studying something doesn't make you bright. Getting a degree does.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eeqzxzj",
+   "x": "Oh, what a tangled web we weave When first we practise to deceive!",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ed8p2zm",
+   "x": "Bzzzzt, try again",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edetgnk",
+   "x": "But should I? And who would I report that too? since none of us 3 are in the same country",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eekerdv",
+   "x": "\u201cAn eye for an eye\u201d Proceeds to take 2 things away from killers",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edgd6fo",
+   "x": "I haven\u2019t read the Quran and I doubt you have either so I can\u2019t agree or disagree with this statement.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:ee5wijm",
+   "x": "And ignoring how \"magic\" works in the same way you support your arguments.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed47cy9",
+   "x": "Praying for me family.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:ee98wzd",
+   "x": "Good potatoes, good pasta.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edsz983",
+   "x": "No thanks.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eere3ap",
+   "x": "Signed up! This is brilliant!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edrigey",
+   "x": "It's actually somewhat maddening to me that there are people who watch his video and actually think he is doing a public service. Yikes..",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ef96s4w",
+   "x": "Wasn\u2019t it 99% of the WORLD\u2019S population? Like how in the fuck is that even possible...",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:eexntdi",
+   "x": "Gotta love acid",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:effzsws",
+   "x": "Today is the only day I really hate my job as a dog walker",
+   "y": "disgust"
+  },
+  {
+   "id": "goemotions:test:eer0hlf",
+   "x": "Now, can you make another applet to change his wallpaper?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee2qylq",
+   "x": "Doesn't mean we can't improve on what we have",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edkj6zy",
+   "x": "DAE hate unnecessarily salty people like OP?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeknym4",
+   "x": "I'm not sure I have heard of this. Really interesting.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:edjcva3",
+   "x": "Yeah, I always thought [NAME] would be an improved [NAME]. It's a damn shame we haven't thrown to him more often.",
+   "y": "embarrassment"
+  },
+  {
+   "id": "goemotions:test:efalm4g",
+   "x": "Um, excuse me? I'm a *rolling* rabbit hole, thank you",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eep70hm",
+   "x": "Love the username <3",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ee0psc2",
+   "x": "Coming for dat golden state ass!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef2n7oz",
+   "x": "The only thing wrong with her is her face. Maybe she has a giving personality?",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:eebt0yo",
+   "x": "Apparently, you'd want an Alberta with a censor on what we read. Bully for you.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edygxot",
+   "x": "Lmao. Fuck, you got me good.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edi7yht",
+   "x": "He's messing with my emotions and my fantasy hockey pool....",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ed8t9b1",
+   "x": "You've never been to England have you?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:een1zzu",
+   "x": "The 10 game rule for expansion also includes AHL games, so regardless of his stint up here he was going to be made available in the Seattle draft",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edhzgg4",
+   "x": "You need to recheck your science. A simple Google search will yield research articles showing a biological and genetic basis for being LGBT. Happy reading!",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:eege7y2",
+   "x": "Molon labe!!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eelbvc2",
+   "x": "Hopefully you saved that letter!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:ef4lrdu",
+   "x": "You look better when people can\u2019t see you <3",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed96s6s",
+   "x": "I wish I had known this when my kitty ran off years ago. \ud83d\ude2d",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:eek6uzl",
+   "x": "It\u2019s the format. It\u2019s like one of those bad [NAME] memes",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eef3jau",
+   "x": "> we can't john beard that big",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ednj5ty",
+   "x": "*DRAINS, CLOGS, BACKED UP LOGS [NAME]!* *OH, NO, TOILET OVERFLOW [NAME]!*",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:ef675xt",
+   "x": "It's absolutely beautiful",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eeaklmk",
+   "x": "The problem is complex but in the 60's til now we where facing major propaganda against marijuana and this stuck to the head of most poeple.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee5urmh",
+   "x": "Man we are sloppy",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eduxkh8",
+   "x": "On reflection I might've been harsh on [NAME], but Bandai's existence was forgettable like a swing flashback in Naruto.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:efeueo2",
+   "x": "Stands to reason. Those with the biggest stick(weapon) and all...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edbrkia",
+   "x": "Same boat here, man.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:edvl240",
+   "x": "Should be Colt Wesley Small Johnson",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef2xxq9",
+   "x": "Sitting at home drunk waiting for my tech to charge so I can sit out back and listen to music lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:edkczfq",
+   "x": "LOL how he not amused?! They dont like the truth haha",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ee8utmi",
+   "x": "I\u2019m sorry to hear that friend :(. It\u2019s for the best most likely if she didn\u2019t accept you for who you are",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:edxiew8",
+   "x": "Arguing the semantics of the word argument. Clever girl...",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eez0k0k",
+   "x": "It\u2019s a terrible thing when someone who doesn\u2019t let themselves laugh has a reddit account",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:eehmhml",
+   "x": "College basketball just big leagued the UFC. We've to wait for it to finish I think.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef9c7s3",
+   "x": "Well that makes sense.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:efa3w8w",
+   "x": "When is the battle point for squad spawning back?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed3h3xi",
+   "x": "Oh bb please tell me about possible sanctions",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee91wv3",
+   "x": "China cheating the rest of the world is horrible for the economy and society.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:eeg1sc5",
+   "x": "She has a good voice for a yoga teacher",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ef10sk3",
+   "x": "He did. He needs the facial hair, and that haircut is horrible he should just shave it and start over.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed4pkry",
+   "x": "I recently came upon the term \"that slaps\" in reference to delicious food, or simply an enjoyable experience.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee21tnl",
+   "x": "Do you people just sit in meme economy and wait for something new to come up?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee1fnks",
+   "x": "/u/897w346354365fdddfs said: > You're funny You're shilly",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ef7fssj",
+   "x": "I had no idea it would hit me as hard as it did. It really changed my view.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ef07txs",
+   "x": "But one-third jokey, one-third pissed and one-third dead serious just doesnt have the same ring does it?",
+   "y": "curiosity"
+  },
+  {
+   "id": "goemotions:test:eemdkb8",
+   "x": "Yeah, even though I give it to him that it was confusing that they designed Crysis 1 for PCs that wouldn't come out for like 5 years.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:edun0k2",
+   "x": "One of my favorite moments",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed9k4o5",
+   "x": "I mean, ya, but this has been his stance for as long as I have been a fan. It isn\u2019t really new for him.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ededips",
+   "x": "Right on [NAME] having a big year, but [NAME] was super disappointing this year.",
+   "y": "disappointment"
+  },
+  {
+   "id": "goemotions:test:edk4ufg",
+   "x": "You don\u2019t have to hate players just for being on a different team. I hate that [NAME] is an [NAME]. I don\u2019t hate [NAME]",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ee4o2mk",
+   "x": "Fake news! but really, that's awesome to have a parent that actually understands how to teach their child accountability.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edtnwpp",
+   "x": "It\u2019s a metaphor. No one cares how big his anatomy is.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efaol2v",
+   "x": "Stop crying already",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:edhr051",
+   "x": "Way too small, what a bummer.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eff32wi",
+   "x": "Lmao I hope I\u2019m not the only one who gets this",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:efffep1",
+   "x": "Happy cake day!",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:edlstd9",
+   "x": "Oh [NAME] it's happening again!",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:eeraeze",
+   "x": "I'd be careful with that, could be construed as cybersquatting which is illegal.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:ee557tj",
+   "x": "This is really helpful, thanks!",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edy4kl7",
+   "x": "Easy just include [NAME] to continue to torment [NAME]",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed9z8oy",
+   "x": "My coworker got cheated on by her boyfriend of 8 years and needs a night out so I can't even get out of it sigh.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed9t9qd",
+   "x": "You can find something sexist or racist or disparaging of some group in just about every movie or tv show.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eevxvpw",
+   "x": "It's on here daily. Karma whores eh?",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eezp9ua",
+   "x": "Claw since AW and logged a fuck ton of hours and no discomfort",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edw4ttk",
+   "x": "[NAME].",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efbh146",
+   "x": "What a turnaround.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:eedqpka",
+   "x": "I would have thought so yeah.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efcgcrc",
+   "x": "You're cool",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efgk9m7",
+   "x": "I love how serious and mad cats get when the dog starts messing around with them all playful",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ed407nf",
+   "x": "You're welcome, I think.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ed6zzxx",
+   "x": "That windshield crack from his skull!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed9sga6",
+   "x": "We need [NAME] to take a 7 year deal or less. I can picture the Dodgers giving [NAME] 7 years",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee38mjm",
+   "x": "Thanks, saved. Will watch it tomorrow morning :)",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edgjvyh",
+   "x": "The [NAME], a great bunch of lads",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eew3wq2",
+   "x": "Watching now. Oh wow we both didn't realize how much we hated this guy. This is one of the most quotable episodes by far.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:ee2onhw",
+   "x": "I have no shame in saying I still have my blanket from when I was a child. And a favorite [NAME] plushie.",
+   "y": "pride"
+  },
+  {
+   "id": "goemotions:test:effb2gi",
+   "x": "It's all greek to me",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeb5zu1",
+   "x": "Same...except that I'm not good looking :",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:efbogyx",
+   "x": "Oh 100%. And I could see [NAME] & [NAME] both picking [NAME] cause of how she wanted to play the game.",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:eewcd7j",
+   "x": "Ah, [NAME] and his random crap again...",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eermq7j",
+   "x": "They had a similar panel last year. It's definitely worth a watch.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edg7oc3",
+   "x": "Well, only the fringe dissipates into the ether.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eehn6sf",
+   "x": "And you got it, a federal tax cut. If you want to pay less taxes overall you need to stop electing democrats.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eees1gr",
+   "x": "I friggin love the [NAME] hug!!!!",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:eczcvgx",
+   "x": "I always plan that, my wife usually has other ideas though.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eczueoz",
+   "x": "Their heart rate and sats are great. Don't know what you're worried about.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ef15dzw",
+   "x": "im done with my break im going to make more i promise",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:editybe",
+   "x": "Thanks for the kindness; it\u2019s all good enough- I\u2019m hoping to move out later this year",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:edvok5j",
+   "x": "I truly hope so",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:efbf9dl",
+   "x": "US team about to get a beat down",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eddktov",
+   "x": "That dad must love monster high as well.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ef6o6b3",
+   "x": "Oh I know lol I overdid it w that comparison. The point is singers have shit vocal nights but that doesn\u2019t make them unprofessional. Shit happens.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:eezc65u",
+   "x": "The essay is optional.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeg061u",
+   "x": "Love the idea of these birds showing up during family gatherings and puking up trinkets",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:ed7z5ry",
+   "x": "INTP or not, that\u2019s the universal language of interest, at least in my book.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eenpbwr",
+   "x": "This is the first time in the last two years I've seen somebody compare current politics to a series other than Harry Potter",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edur7a5",
+   "x": "Lol ok \ud83d\udc4c\ud83c\udffe",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ed4ob8u",
+   "x": "Just ride the subway in NYC and watch how everyone behaves. Don\u2019t stare, though.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed4bex7",
+   "x": "Wow that\u2019s scary, she\u2019s so young and healthy. I hate that.",
+   "y": "fear"
+  },
+  {
+   "id": "goemotions:test:ediiyko",
+   "x": "Nothing against bartenders at all. Dumbass people like [NAME], I make fun of because I can.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eelhdw9",
+   "x": "SCREENSHOT THIS.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eea2j7t",
+   "x": "i hate [NAME] and 20 good men",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:edji25m",
+   "x": "Guilty as well!",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:eegou3r",
+   "x": "You can't rightfully earn a billion dollars. Your employees can, and fifty thousand people in sweatshops can, but a single person cant",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed22chg",
+   "x": "Wouldn't the powder be derived from the crystalline MDMA?",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eearbor",
+   "x": "Triggered:: Welp guess it's time for me to re-up lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eewa9ft",
+   "x": "Red, Green, Blue. It's like a Christmas tree Edit: lol",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eehej6e",
+   "x": "[NAME] sweetie i\u2019m so sorry",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:ee60k0m",
+   "x": "Toxic feminism is ti blame",
+   "y": "anger"
+  },
+  {
+   "id": "goemotions:test:eez7z2q",
+   "x": "You know that mista mista lady? I think I just killed her. - [NAME]",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeuo6d4",
+   "x": "Sapa is pretty good, but Takashi is by far the best quality sushi in Salt Lake.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:edmw8rt",
+   "x": "Their official logic is that it reduces turn-over, but yeah, the other reasons are kind of obvious.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efacxvv",
+   "x": "I'm a [NAME] and tripping has only strengthened my faith. To each their own.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeig4ll",
+   "x": "He is sacrificing himself for our sins. [NAME] bless.",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:edth1j2",
+   "x": "He may be jealous that you were able to do so",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eduyvb4",
+   "x": "I live in Canterbury haha",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:edlyyye",
+   "x": "I just came",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee8vuxa",
+   "x": "Yeah, that one. I forgot the name earlier.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee4e6rg",
+   "x": "This whole ordeal seems entirely pointless, but i don't want to turn away in case i miss some drama",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:edv92ck",
+   "x": "As a person that regularly down votes people that repost front age gifs, I will award you an upvote because this makes me laugh every time.",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:ef7rj8o",
+   "x": "They scammed you by wasting your time",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edne8j4",
+   "x": "I think I translates more into \"Waiting to see what kind of Brexit turd-burger Westminster eventually vomits up\".",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:ed3zbgg",
+   "x": "I ate my mommy and daddy",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ef0qqe4",
+   "x": "LOVE THIS!!",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:efdvxbg",
+   "x": "Just rumors online, it most likely won't happen",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:ee2hhgz",
+   "x": "This.. im sorry but this is a dumb reply. Ofc it was fake kindness golly",
+   "y": "remorse"
+  },
+  {
+   "id": "goemotions:test:ee1ppz2",
+   "x": "My son isn't old enough to remember his brother and my husband and I feel like that's a blessing.",
+   "y": "love"
+  },
+  {
+   "id": "goemotions:test:ef0l1n5",
+   "x": "TAMAR ESPECIALLY!!!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eea2kfj",
+   "x": "This is the most high school post I\u2019ve ever seen on this subreddit.",
+   "y": "admiration"
+  },
+  {
+   "id": "goemotions:test:eekim14",
+   "x": "You didnt!",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edqu2eu",
+   "x": "After he left the bus, the two harpies sat next to each other and discussed why they were unable to find a decent man.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeme0j0",
+   "x": "It's fairly modern.. It opened in 2007.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edy0u5j",
+   "x": "Good luck!",
+   "y": "optimism"
+  },
+  {
+   "id": "goemotions:test:edbt4wx",
+   "x": "Nobody left Milky Way yet because of reapers. It\u2019s not possible nobody got in for the same reason, or a similar more localized reason",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:efd2msq",
+   "x": "> don't tax anyone what a stupid idea.",
+   "y": "annoyance"
+  },
+  {
+   "id": "goemotions:test:edgdc1b",
+   "x": "Lmao, your joke did not go unnoticed to me!",
+   "y": "amusement"
+  },
+  {
+   "id": "goemotions:test:eds0hr5",
+   "x": "Wow, season 3 is actually out already. Need to check it out",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:efenjxu",
+   "x": "I\u2019ve never seen such dramatic tongue involvement.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ed1d6a4",
+   "x": "Knowing [NAME] he\u2019d probably give [NAME] up for a 5th rounder smh",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:ee5fz4k",
+   "x": "auto play really sucks but sex education was a really good show ngl I binged the whole thing in like two days.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:edbzxap",
+   "x": "Praying for the one who wrote that, that he isn't gonna caught...",
+   "y": "caring"
+  },
+  {
+   "id": "goemotions:test:ees8hg4",
+   "x": "Gee, thanks for waking up after being told for over a decade.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:ed6vcfh",
+   "x": "That all-star who won the calder",
+   "y": "joy"
+  },
+  {
+   "id": "goemotions:test:edbjcwi",
+   "x": "Take a seat young ragewalker.",
+   "y": "excitement"
+  },
+  {
+   "id": "goemotions:test:ee9nsuj",
+   "x": "*looks at YouTube comments sections* Um. I'm not so sure.",
+   "y": "confusion"
+  },
+  {
+   "id": "goemotions:test:efat5t8",
+   "x": "Welp , that statement is not very wrong.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:efaegvh",
+   "x": "Something is eating this poor redditor and I don\u2019t think it\u2019s the injustice of society at large to accept face tattoos.",
+   "y": "disapproval"
+  },
+  {
+   "id": "goemotions:test:ee8yo65",
+   "x": "What happened to one of your star players?? i saw the headline 'freak injury' or someting like that.. but i was too scared to see someting gruesome..",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:effplzu",
+   "x": "Can't believe me and my family were gonna leave five minutes early to beat the traffic. Honestly the best game I've ever seen live",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edxbkzt",
+   "x": "they do poorly making me feel otherwise",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eeqmrl2",
+   "x": "I thought you were suggesting a bigger knife for a second.",
+   "y": "neutral"
+  },
+  {
+   "id": "goemotions:test:eegoke0",
+   "x": "\"The first step, is to put on a set of vicious stilleto claws. This doesn't make things any easier, but it does build character\"",
+   "y": "approval"
+  },
+  {
+   "id": "goemotions:test:ed9b9rk",
+   "x": "if only we could blast this type of stuff out there for everyone to hear, then we might just get get those neo libs to the realization.",
+   "y": "realization"
+  },
+  {
+   "id": "goemotions:test:efdvksk",
+   "x": "D'oh, it's even in the title! Thanks.",
+   "y": "gratitude"
+  },
+  {
+   "id": "goemotions:test:eetrfd1",
+   "x": "I'm surprised that this is still happening despite the threats of an invasion of manbij.",
+   "y": "surprise"
+  },
+  {
+   "id": "goemotions:test:edxf3sw",
+   "x": "I plan on being respectful lol. I hope he\u2019s there.",
+   "y": "optimism"
+  }
+ ]
+}
